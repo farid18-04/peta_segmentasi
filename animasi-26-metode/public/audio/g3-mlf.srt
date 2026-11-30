@@ -1,0 +1,20 @@
+1
+00:00:00,100 --> 00:00:07,707
+Pada cara ini, manusia yang memutuskan ciri apa yang dihitung, misalnya warna, tekstur, dan bentuk.
+
+2
+00:00:07,657 --> 00:00:14,881
+Lalu sebuah pengklasifikasi belajar dari contoh potongan gambar yang sudah diberi nama, misalnya vegetasi atau tanah.
+
+3
+00:00:14,881 --> 00:00:19,498
+Setelah belajar, ia menebak nama untuk potongan gambar yang baru.
+
+4
+00:00:19,498 --> 00:00:24,960
+Kuncinya ada dua: contoh yang diberi nama, dan ciri yang dirancang manusia.
+
+5
+00:00:24,960 --> 00:00:29,261
+Kalau ciri yang dipilih kurang tepat, hasilnya pun kurang tepat.
+

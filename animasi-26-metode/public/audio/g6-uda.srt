@@ -1,0 +1,20 @@
+1
+00:00:00,100 --> 00:00:06,418
+Bayangkan model yang dilatih di gambar sintetis dari permainan komputer, lalu dipakai pada foto nyata.
+
+2
+00:00:06,368 --> 00:00:10,407
+Penampilannya berbeda, jadi hasilnya sering turun.
+
+3
+00:00:10,407 --> 00:00:20,394
+Adaptasi domain menyesuaikan model dari domain sumber yang punya tanda ke domain target yang tidak punya tanda, dengan membuat keluaran atau fitur kedua domain tampak mirip bagi model.
+
+4
+00:00:20,394 --> 00:00:23,972
+Ia berguna ketika tanda di domain target mahal.
+
+5
+00:00:23,972 --> 00:00:28,538
+Tetapi gambar dari domain target harus tersedia untuk menyesuaikannya.
+

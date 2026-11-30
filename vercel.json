@@ -1,0 +1,10 @@
+{
+  "cleanUrls": false,
+  "redirects": [
+    {
+      "source": "/",
+      "destination": "/atlas/index.html",
+      "permanent": false
+    }
+  ]
+}

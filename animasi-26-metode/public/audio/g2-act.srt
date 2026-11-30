@@ -1,0 +1,32 @@
+1
+00:00:00,100 --> 00:00:05,246
+Di sini kita tidak mengelompokkan titik, melainkan menggerakkan sebuah kurva.
+
+2
+00:00:05,196 --> 00:00:09,842
+Kurva dipasang melingkari objek, lalu bergerak sedikit demi sedikit.
+
+3
+00:00:09,842 --> 00:00:11,984
+Ada dua tarikan.
+
+4
+00:00:11,984 --> 00:00:16,750
+Satu menjaga kurva tetap halus, satu lagi menariknya ke tepi benda.
+
+5
+00:00:16,750 --> 00:00:22,026
+Ketika keduanya seimbang, kurva berhenti, dan itulah batas objek.
+
+6
+00:00:22,026 --> 00:00:26,130
+Ibaratnya karet gelang yang menyusut mengelilingi sebuah benda.
+
+7
+00:00:26,130 --> 00:00:29,340
+Hasilnya batas yang halus dan tertutup.
+
+8
+00:00:29,340 --> 00:00:33,682
+Tetapi di mana kurva dipasang pada awalnya ikut menentukan hasil.
+

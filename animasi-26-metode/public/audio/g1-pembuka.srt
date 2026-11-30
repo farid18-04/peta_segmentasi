@@ -1,0 +1,20 @@
+1
+00:00:00,100 --> 00:00:03,903
+Gambar adalah kumpulan titik kecil yang disebut piksel.
+
+2
+00:00:03,853 --> 00:00:08,682
+Menandai bagian-bagian penting di dalam gambar itulah yang disebut segmentasi.
+
+3
+00:00:08,682 --> 00:00:14,248
+Hasilnya berupa mask, yaitu lapisan penanda yang menunjukkan bagian mana yang dipilih.
+
+4
+00:00:14,248 --> 00:00:19,302
+Ada banyak cara menandai, dan tiap cara memakai aturan kerja yang berbeda.
+
+5
+00:00:19,302 --> 00:00:22,656
+Mari kita kenali satu per satu bersama Nara.
+

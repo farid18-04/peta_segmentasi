@@ -1,0 +1,20 @@
+1
+00:00:00,100 --> 00:00:04,471
+Pada belajar tanpa label, model tidak diberi nama apa pun.
+
+2
+00:00:04,421 --> 00:00:13,092
+Ia belajar dari struktur gambar itu sendiri, misalnya bagian mana yang berkesesuaian antar gambar, lalu mengelompokkan titik yang cirinya mirip.
+
+3
+00:00:13,092 --> 00:00:19,025
+Hasilnya berupa kelompok, dan nama untuk kelompok itu baru ditentukan belakangan oleh manusia.
+
+4
+00:00:19,025 --> 00:00:24,894
+Self-supervised adalah cabang yang belajar dari tugas buatan, tanpa tanda dari manusia.
+
+5
+00:00:24,894 --> 00:00:29,302
+Keduanya sering dibahas bersama, tetapi tidak sama persis.
+

@@ -1,0 +1,12 @@
+1
+00:00:00,100 --> 00:00:05,957
+Model besar ini bisa dipakai tanpa dilatih ulang, tetapi melatih model tetap butuh tanda.
+
+2
+00:00:05,907 --> 00:00:10,880
+Bagaimana kalau tandanya sedikit, atau gambarnya dari tempat yang berbeda?
+
+3
+00:00:10,880 --> 00:00:13,643
+Itu soal strategi pelatihan.
+

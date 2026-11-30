@@ -1,0 +1,24 @@
+1
+00:00:00,100 --> 00:00:04,825
+Setelah SAM terbit, banyak turunan dibuat untuk kebutuhan berbeda.
+
+2
+00:00:04,775 --> 00:00:08,722
+Ada yang mempertajam kualitas mask pada bentuk yang halus.
+
+3
+00:00:08,722 --> 00:00:13,511
+Ada yang dibuat lebih ringan agar bisa berjalan di ponsel atau perangkat kecil.
+
+4
+00:00:13,511 --> 00:00:16,643
+Ada yang disesuaikan untuk citra medis.
+
+5
+00:00:16,643 --> 00:00:22,447
+Kata turunan menutupi cara kerja yang berbeda-beda, jadi tiap nama perlu dibaca sendiri.
+
+6
+00:00:22,447 --> 00:00:29,117
+Di sini kita hanya melihat gambaran besarnya: lebih rapi, lebih ringan, atau lebih khusus.
+

@@ -1,0 +1,178 @@
+{
+ "semi": {
+  "dur": 28.71,
+  "cues": [
+   {
+    "s": 0.1,
+    "e": 3.65,
+    "t": "Menandai gambar satu per satu sangat melelahkan."
+   },
+   {
+    "s": 3.6,
+    "e": 11.47,
+    "t": "Pada cara semi-supervised, kita hanya menandai sebagian kecil gambar, lalu memanfaatkan banyak gambar lain yang tidak bertanda."
+   },
+   {
+    "s": 11.47,
+    "e": 20.03,
+    "t": "Idenya, model harus memberi jawaban yang konsisten untuk gambar yang sama walau diubah sedikit, misalnya dibuat lebih buram atau lebih gelap."
+   },
+   {
+    "s": 20.03,
+    "e": 24.56,
+    "t": "Konsistensi itu menjadi pelajaran tambahan dari gambar tanpa tanda."
+   },
+   {
+    "s": 24.56,
+    "e": 28.71,
+    "t": "Ini bukan jenis model baru, melainkan cara melatih."
+   }
+  ],
+  "text": "Menandai gambar satu per satu sangat melelahkan. Pada cara semi-supervised, kita hanya menandai sebagian kecil gambar, lalu memanfaatkan banyak gambar lain yang tidak bertanda. Idenya, model harus memberi jawaban yang konsisten untuk gambar yang sama walau diubah sedikit, misalnya dibuat lebih buram atau lebih gelap. Konsistensi itu menjadi pelajaran tambahan dari gambar tanpa tanda. Ini bukan jenis model baru, melainkan cara melatih."
+ },
+ "weak": {
+  "dur": 29.29,
+  "cues": [
+   {
+    "s": 0.1,
+    "e": 7.88,
+    "t": "Kadang tanda yang kita punya hanya kasar: sekadar daftar isi gambar, beberapa titik, coretan, atau kotak."
+   },
+   {
+    "s": 7.83,
+    "e": 10.29,
+    "t": "Itu disebut label lemah."
+   },
+   {
+    "s": 10.29,
+    "e": 14.78,
+    "t": "Model belajar menyimpulkan batas objek dari petunjuk yang kasar itu."
+   },
+   {
+    "s": 14.78,
+    "e": 23.41,
+    "t": "Salah satu caranya memakai peta aktivasi kelas, yang menunjukkan bagian gambar yang paling menentukan jawaban, lalu dipakai sebagai benih mask."
+   },
+   {
+    "s": 23.41,
+    "e": 29.29,
+    "t": "Peta itu biasanya hanya menandai bagian kecil yang paling khas, jadi masih perlu disempurnakan."
+   }
+  ],
+  "text": "Kadang tanda yang kita punya hanya kasar: sekadar daftar isi gambar, beberapa titik, coretan, atau kotak. Itu disebut label lemah. Model belajar menyimpulkan batas objek dari petunjuk yang kasar itu. Salah satu caranya memakai peta aktivasi kelas, yang menunjukkan bagian gambar yang paling menentukan jawaban, lalu dipakai sebagai benih mask. Peta itu biasanya hanya menandai bagian kecil yang paling khas, jadi masih perlu disempurnakan."
+ },
+ "unsup": {
+  "dur": 29.3,
+  "cues": [
+   {
+    "s": 0.1,
+    "e": 4.47,
+    "t": "Pada belajar tanpa label, model tidak diberi nama apa pun."
+   },
+   {
+    "s": 4.42,
+    "e": 13.09,
+    "t": "Ia belajar dari struktur gambar itu sendiri, misalnya bagian mana yang berkesesuaian antar gambar, lalu mengelompokkan titik yang cirinya mirip."
+   },
+   {
+    "s": 13.09,
+    "e": 19.02,
+    "t": "Hasilnya berupa kelompok, dan nama untuk kelompok itu baru ditentukan belakangan oleh manusia."
+   },
+   {
+    "s": 19.02,
+    "e": 24.89,
+    "t": "Self-supervised adalah cabang yang belajar dari tugas buatan, tanpa tanda dari manusia."
+   },
+   {
+    "s": 24.89,
+    "e": 29.3,
+    "t": "Keduanya sering dibahas bersama, tetapi tidak sama persis."
+   }
+  ],
+  "text": "Pada belajar tanpa label, model tidak diberi nama apa pun. Ia belajar dari struktur gambar itu sendiri, misalnya bagian mana yang berkesesuaian antar gambar, lalu mengelompokkan titik yang cirinya mirip. Hasilnya berupa kelompok, dan nama untuk kelompok itu baru ditentukan belakangan oleh manusia. Self-supervised adalah cabang yang belajar dari tugas buatan, tanpa tanda dari manusia. Keduanya sering dibahas bersama, tetapi tidak sama persis."
+ },
+ "uda": {
+  "dur": 28.54,
+  "cues": [
+   {
+    "s": 0.1,
+    "e": 6.42,
+    "t": "Bayangkan model yang dilatih di gambar sintetis dari permainan komputer, lalu dipakai pada foto nyata."
+   },
+   {
+    "s": 6.37,
+    "e": 10.41,
+    "t": "Penampilannya berbeda, jadi hasilnya sering turun."
+   },
+   {
+    "s": 10.41,
+    "e": 20.39,
+    "t": "Adaptasi domain menyesuaikan model dari domain sumber yang punya tanda ke domain target yang tidak punya tanda, dengan membuat keluaran atau fitur kedua domain tampak mirip bagi model."
+   },
+   {
+    "s": 20.39,
+    "e": 23.97,
+    "t": "Ia berguna ketika tanda di domain target mahal."
+   },
+   {
+    "s": 23.97,
+    "e": 28.54,
+    "t": "Tetapi gambar dari domain target harus tersedia untuk menyesuaikannya."
+   }
+  ],
+  "text": "Bayangkan model yang dilatih di gambar sintetis dari permainan komputer, lalu dipakai pada foto nyata. Penampilannya berbeda, jadi hasilnya sering turun. Adaptasi domain menyesuaikan model dari domain sumber yang punya tanda ke domain target yang tidak punya tanda, dengan membuat keluaran atau fitur kedua domain tampak mirip bagi model. Ia berguna ketika tanda di domain target mahal. Tetapi gambar dari domain target harus tersedia untuk menyesuaikannya."
+ },
+ "dg": {
+  "dur": 34.2,
+  "cues": [
+   {
+    "s": 0.1,
+    "e": 4.44,
+    "t": "Sekarang bayangkan kita tidak punya gambar dari tempat baru sama sekali."
+   },
+   {
+    "s": 4.39,
+    "e": 12.08,
+    "t": "Generalisasi domain melatih model agar tetap bekerja pada tempat atau kondisi yang belum pernah dilihat, tanpa mengakses data target."
+   },
+   {
+    "s": 12.08,
+    "e": 19.35,
+    "t": "Bedanya dengan adaptasi, adaptasi boleh melihat gambar target tanpa tanda, sedangkan generalisasi tidak."
+   },
+   {
+    "s": 19.35,
+    "e": 25.7,
+    "t": "Caranya, antara lain, membuat model terbiasa dengan banyak variasi tampilan saat dilatih."
+   },
+   {
+    "s": 25.7,
+    "e": 28.7,
+    "t": "Ini lebih sulit dan tidak ada jaminan."
+   },
+   {
+    "s": 28.7,
+    "e": 34.2,
+    "t": "Di peta kita, kelompok ini masih berupa konsep, belum ada algoritma tercatat."
+   }
+  ],
+  "text": "Sekarang bayangkan kita tidak punya gambar dari tempat baru sama sekali. Generalisasi domain melatih model agar tetap bekerja pada tempat atau kondisi yang belum pernah dilihat, tanpa mengakses data target. Bedanya dengan adaptasi, adaptasi boleh melihat gambar target tanpa tanda, sedangkan generalisasi tidak. Caranya, antara lain, membuat model terbiasa dengan banyak variasi tampilan saat dilatih. Ini lebih sulit dan tidak ada jaminan. Di peta kita, kelompok ini masih berupa konsep, belum ada algoritma tercatat."
+ },
+ "penutup": {
+  "dur": 9.43,
+  "cues": [
+   {
+    "s": 0.1,
+    "e": 5.14,
+    "t": "Strategi tadi bukan cara memisahkan gambar, melainkan cara melatih."
+   },
+   {
+    "s": 5.09,
+    "e": 9.43,
+    "t": "Terakhir, dua alat bantu yang sering dipakai di balik layar."
+   }
+  ],
+  "text": "Strategi tadi bukan cara memisahkan gambar, melainkan cara melatih. Terakhir, dua alat bantu yang sering dipakai di balik layar."
+ }
+}

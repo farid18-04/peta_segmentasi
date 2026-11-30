@@ -1,0 +1,32 @@
+1
+00:00:00,100 --> 00:00:04,456
+Bayangkan kita ingin memisahkan tanah yang terang dari tanaman yang gelap.
+
+2
+00:00:04,406 --> 00:00:09,064
+Caranya sederhana: pilih satu angka kecerahan sebagai batas.
+
+3
+00:00:09,064 --> 00:00:14,986
+Setiap titik gambar yang lebih terang dari batas masuk satu kelompok, sisanya masuk kelompok lain.
+
+4
+00:00:14,986 --> 00:00:21,223
+Angka batas bisa dipilih sendiri, atau dihitung otomatis dari sebaran kecerahan seluruh gambar.
+
+5
+00:00:21,223 --> 00:00:26,407
+Ini mirip ayakan beras: yang lebih besar tertahan, yang kecil lolos.
+
+6
+00:00:26,407 --> 00:00:32,301
+Bedanya, ayakan membandingkan ukuran, sedangkan ambang membandingkan kecerahan.
+
+7
+00:00:32,301 --> 00:00:35,419
+Hasilnya cepat, tetapi kasar.
+
+8
+00:00:35,419 --> 00:00:40,486
+Kalau cahaya di gambar tidak rata, satu angka bisa keliru di sebagian tempat.
+

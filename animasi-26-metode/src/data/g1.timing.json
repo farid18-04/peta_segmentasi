@@ -1,0 +1,182 @@
+{
+ "pembuka": {
+  "dur": 22.66,
+  "cues": [
+   {
+    "s": 0.1,
+    "e": 3.9,
+    "t": "Gambar adalah kumpulan titik kecil yang disebut piksel."
+   },
+   {
+    "s": 3.85,
+    "e": 8.68,
+    "t": "Menandai bagian-bagian penting di dalam gambar itulah yang disebut segmentasi."
+   },
+   {
+    "s": 8.68,
+    "e": 14.25,
+    "t": "Hasilnya berupa mask, yaitu lapisan penanda yang menunjukkan bagian mana yang dipilih."
+   },
+   {
+    "s": 14.25,
+    "e": 19.3,
+    "t": "Ada banyak cara menandai, dan tiap cara memakai aturan kerja yang berbeda."
+   },
+   {
+    "s": 19.3,
+    "e": 22.66,
+    "t": "Mari kita kenali satu per satu bersama Nara."
+   }
+  ],
+  "text": "Gambar adalah kumpulan titik kecil yang disebut piksel. Menandai bagian-bagian penting di dalam gambar itulah yang disebut segmentasi. Hasilnya berupa mask, yaitu lapisan penanda yang menunjukkan bagian mana yang dipilih. Ada banyak cara menandai, dan tiap cara memakai aturan kerja yang berbeda. Mari kita kenali satu per satu bersama Nara."
+ },
+ "thr": {
+  "dur": 40.49,
+  "cues": [
+   {
+    "s": 0.1,
+    "e": 4.46,
+    "t": "Bayangkan kita ingin memisahkan tanah yang terang dari tanaman yang gelap."
+   },
+   {
+    "s": 4.41,
+    "e": 9.06,
+    "t": "Caranya sederhana: pilih satu angka kecerahan sebagai batas."
+   },
+   {
+    "s": 9.06,
+    "e": 14.99,
+    "t": "Setiap titik gambar yang lebih terang dari batas masuk satu kelompok, sisanya masuk kelompok lain."
+   },
+   {
+    "s": 14.99,
+    "e": 21.22,
+    "t": "Angka batas bisa dipilih sendiri, atau dihitung otomatis dari sebaran kecerahan seluruh gambar."
+   },
+   {
+    "s": 21.22,
+    "e": 26.41,
+    "t": "Ini mirip ayakan beras: yang lebih besar tertahan, yang kecil lolos."
+   },
+   {
+    "s": 26.41,
+    "e": 32.3,
+    "t": "Bedanya, ayakan membandingkan ukuran, sedangkan ambang membandingkan kecerahan."
+   },
+   {
+    "s": 32.3,
+    "e": 35.42,
+    "t": "Hasilnya cepat, tetapi kasar."
+   },
+   {
+    "s": 35.42,
+    "e": 40.49,
+    "t": "Kalau cahaya di gambar tidak rata, satu angka bisa keliru di sebagian tempat."
+   }
+  ],
+  "text": "Bayangkan kita ingin memisahkan tanah yang terang dari tanaman yang gelap. Caranya sederhana: pilih satu angka kecerahan sebagai batas. Setiap titik gambar yang lebih terang dari batas masuk satu kelompok, sisanya masuk kelompok lain. Angka batas bisa dipilih sendiri, atau dihitung otomatis dari sebaran kecerahan seluruh gambar. Ini mirip ayakan beras: yang lebih besar tertahan, yang kecil lolos. Bedanya, ayakan membandingkan ukuran, sedangkan ambang membandingkan kecerahan. Hasilnya cepat, tetapi kasar. Kalau cahaya di gambar tidak rata, satu angka bisa keliru di sebagian tempat."
+ },
+ "edge": {
+  "dur": 30.37,
+  "cues": [
+   {
+    "s": 0.1,
+    "e": 4.98,
+    "t": "Sekarang kita tidak bertanya apa isi tiap titik, tetapi di mana batasnya."
+   },
+   {
+    "s": 4.93,
+    "e": 9.25,
+    "t": "Di tepi rumah atau tepi jalan, kecerahan berubah dengan cepat."
+   },
+   {
+    "s": 9.25,
+    "e": 16.96,
+    "t": "Komputer menghitung seberapa cepat kecerahan berubah dari satu titik ke titik di sebelahnya, lalu menandai tempat perubahan yang paling besar."
+   },
+   {
+    "s": 16.96,
+    "e": 22.68,
+    "t": "Ibaratnya menelusuri garis pantai: batas darat dan laut terlihat dari perubahan warna."
+   },
+   {
+    "s": 22.68,
+    "e": 25.19,
+    "t": "Hasilnya berupa garis."
+   },
+   {
+    "s": 25.19,
+    "e": 30.37,
+    "t": "Garis itu sering putus-putus, jadi tidak otomatis menjadi daerah yang utuh."
+   }
+  ],
+  "text": "Sekarang kita tidak bertanya apa isi tiap titik, tetapi di mana batasnya. Di tepi rumah atau tepi jalan, kecerahan berubah dengan cepat. Komputer menghitung seberapa cepat kecerahan berubah dari satu titik ke titik di sebelahnya, lalu menandai tempat perubahan yang paling besar. Ibaratnya menelusuri garis pantai: batas darat dan laut terlihat dari perubahan warna. Hasilnya berupa garis. Garis itu sering putus-putus, jadi tidak otomatis menjadi daerah yang utuh."
+ },
+ "reg": {
+  "dur": 42.2,
+  "cues": [
+   {
+    "s": 0.1,
+    "e": 4.05,
+    "t": "Cara ketiga memisahkan gambar menjadi daerah-daerah."
+   },
+   {
+    "s": 4,
+    "e": 7.55,
+    "t": "Kita mulai dari satu titik awal yang disebut benih."
+   },
+   {
+    "s": 7.55,
+    "e": 13.05,
+    "t": "Lalu kita periksa titik-titik tetangganya: kalau cukup mirip, ikut bergabung."
+   },
+   {
+    "s": 13.05,
+    "e": 19,
+    "t": "Daerahnya melebar sedikit demi sedikit, dan berhenti ketika tetangganya sudah terlalu berbeda."
+   },
+   {
+    "s": 19,
+    "e": 27.3,
+    "t": "Ini mirip meneteskan tinta di kertas basah, tetapi komputer tidak merembes, ia memeriksa tetangga satu per satu dengan aturan kemiripan."
+   },
+   {
+    "s": 27.3,
+    "e": 33.58,
+    "t": "Ada juga cara lain, yaitu membagi gambar menjadi blok, lalu menggabungkan blok yang serupa."
+   },
+   {
+    "s": 33.58,
+    "e": 37.52,
+    "t": "Kelebihannya, hasilnya berupa daerah yang utuh."
+   },
+   {
+    "s": 37.52,
+    "e": 42.2,
+    "t": "Kekurangannya, hasil sangat bergantung pada titik awal yang dipilih."
+   }
+  ],
+  "text": "Cara ketiga memisahkan gambar menjadi daerah-daerah. Kita mulai dari satu titik awal yang disebut benih. Lalu kita periksa titik-titik tetangganya: kalau cukup mirip, ikut bergabung. Daerahnya melebar sedikit demi sedikit, dan berhenti ketika tetangganya sudah terlalu berbeda. Ini mirip meneteskan tinta di kertas basah, tetapi komputer tidak merembes, ia memeriksa tetangga satu per satu dengan aturan kemiripan. Ada juga cara lain, yaitu membagi gambar menjadi blok, lalu menggabungkan blok yang serupa. Kelebihannya, hasilnya berupa daerah yang utuh. Kekurangannya, hasil sangat bergantung pada titik awal yang dipilih."
+ },
+ "penutup": {
+  "dur": 12.7,
+  "cues": [
+   {
+    "s": 0.1,
+    "e": 3.58,
+    "t": "Tiga cara ini sama-sama tidak tahu nama benda."
+   },
+   {
+    "s": 3.52,
+    "e": 7.17,
+    "t": "Mereka hanya memakai kecerahan dan kedekatan titik."
+   },
+   {
+    "s": 7.17,
+    "e": 12.7,
+    "t": "Cara berikutnya mengelompokkan titik berdasarkan kemiripan ciri, bukan hanya letaknya."
+   }
+  ],
+  "text": "Tiga cara ini sama-sama tidak tahu nama benda. Mereka hanya memakai kecerahan dan kedekatan titik. Cara berikutnya mengelompokkan titik berdasarkan kemiripan ciri, bukan hanya letaknya."
+ }
+}

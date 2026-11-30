@@ -1,0 +1,24 @@
+1
+00:00:00,100 --> 00:00:04,509
+Transformer memotong gambar menjadi kepingan kecil yang disebut token.
+
+2
+00:00:04,459 --> 00:00:11,986
+Lalu setiap kepingan boleh memperhatikan semua kepingan lain sejak lapisan awal, jadi konteks seluruh gambar langsung tersedia.
+
+3
+00:00:11,986 --> 00:00:18,078
+Ibaratnya rapat di mana setiap orang boleh bicara dengan semua orang, bukan hanya tetangga di sebelahnya.
+
+4
+00:00:18,078 --> 00:00:20,827
+Kekuatannya konteks yang luas.
+
+5
+00:00:20,827 --> 00:00:25,946
+Kelemahannya butuh banyak data dan hitungannya cepat membesar saat kepingannya banyak.
+
+6
+00:00:25,946 --> 00:00:34,236
+Satu catatan: model dasar yang sering disebut, ViT, adalah model pengenal gambar, bukan metode segmentasi.
+

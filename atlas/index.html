@@ -1,0 +1,154 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Atlas Segmentasi Citra</title>
+<meta name="description" content="Atlas interaktif segmentasi citra: lab, sejarah, taksonomi, dan peta peluang riset.">
+<link rel="stylesheet" href="atlas.css">
+<script src="../taksonomi-segmentasi/data.js" defer></script>
+<script src="lab.js" defer></script>
+<script src="pohon.js" defer></script>
+<script src="atlas.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Lewati ke isi utama</a>
+
+<header class="nav" id="nav">
+  <a class="brand" href="#top" aria-label="Atlas Segmentasi, ke atas"><span class="logo" aria-hidden="true"></span>Atlas Segmentasi</a>
+  <nav aria-label="Bagian halaman">
+    <a href="#lab">Lab</a><a href="#sejarah">Sejarah</a><a href="#taksonomi">Taksonomi</a><a href="#pohon">Pohon</a><a href="#literatur">Pembanding</a><a href="#mekanisme">Mekanisme Riset</a><a href="#peluang">Peluang</a><a href="#sumber">Sumber</a><a href="#glosarium">Glosarium</a><a href="metode/index.html">26 Metode</a><a href="slr/index.html">Tabel SLR</a><a href="tanya/index.html">Tanya Atlas</a>
+  </nav>
+  <button type="button" id="theme" class="icon" aria-label="Ganti tema terang atau gelap"><span aria-hidden="true">◐</span></button>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="hero-copy reveal">
+      <p class="eyebrow">Orientasi S3 · draf untuk diskusi</p>
+      <h1>Memahami <em>segmentasi citra</em>, dari ambang hingga foundation model.</h1>
+      <p class="lead">Satu halaman untuk melihat cara kerja, membaca sejarah, menelusuri taksonomi, dan menemukan pertanyaan riset. Setiap klaim diberi label dan sumbernya dicocokkan.</p>
+      <div class="cta"><a class="btn primary" href="#lab">Coba lab interaktif</a><a class="btn" href="#taksonomi">Jelajahi taksonomi</a></div>
+      <dl class="stats" id="stats"></dl>
+    </div>
+    <figure class="hero-card reveal" aria-label="Anatomi 5 lapisan segmentasi citra dalam tampilan terurai (exploded view)">
+      <canvas id="hero-cv" width="540" height="500" role="img" aria-label="Lima lapisan segmentasi citra melayang secara isometrik"></canvas>
+    </figure>
+  </section>
+
+  <section id="lab" class="block">
+    <div class="head reveal"><p class="eyebrow">1 · Lab</p><h2>Lihat sendiri bagaimana tiap era "melihat" gambar</h2>
+      <p>Empat mode pertama menjalankan algoritma sungguhan pada citra sintetis buatan sendiri. Tiga mode terakhir menggambarkan jenis tugas memakai mask buatan, bukan keluaran model.</p></div>
+    <div class="lab reveal">
+      <div class="lab-view">
+        <canvas id="lab-cv" width="320" height="200" role="img" aria-label="Hasil segmentasi pada mode terpilih"></canvas>
+        <ul class="legend" id="lab-legend" aria-label="Legenda"></ul>
+      </div>
+      <div class="lab-ctrl">
+        <div class="seg" id="modes" role="tablist" aria-label="Mode segmentasi"></div>
+        <div class="ctrl" id="ctrls"></div>
+        <p class="note" id="lab-note" aria-live="polite"></p>
+        <button type="button" class="btn small" id="lab-more">Baca penjelasan lengkap</button> <a class="btn small" href="metode/index.html">Galeri 26 metode →</a> <a class="btn small" href="metode/video-penjelasan.html">Pemutar video →</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="sejarah" class="block">
+    <div class="head reveal"><p class="eyebrow">2 · Sejarah</p><h2>Tujuh babak, tiap babak lahir dari kelemahan sebelumnya</h2>
+      <p>Narasi orientasi dari peta lama [Interpretasi]; jangan dipakai sebagai bukti tren sebelum ada sumber. Klik metode untuk membaca rinciannya.</p></div>
+    <ol class="eras" id="eras"></ol>
+    <details class="list"><summary>Linimasa rinci 39 butir (dibawa dari peta lama)</summary><p class="muted">Tahun dan pengusul dari peta lama; sebagian butir bertanda "perlu verifikasi". Belum dicocokkan ulang [Interpretasi].</p><div class="cmp-wrap" id="tl"></div></details>
+  </section>
+
+  <section id="taksonomi" class="block">
+    <div class="head reveal"><p class="eyebrow">3 · Taksonomi</p><h2>Peta keluarga metode</h2>
+      <p>Lingkar dalam = kelompok, lingkar luar = keluarga metode. Pengelompokan ini adalah [Usulan] dan tidak saling lepas.</p></div>
+    <div class="tax reveal">
+      <div class="tax-tools"><label class="sr" for="q">Cari metode</label><input id="q" type="search" placeholder="Cari: U-Net, Otsu, SAM, domain…" autocomplete="off"><div id="chips" class="chips" aria-label="Saring kelompok"></div><div id="qres" class="chips" aria-live="polite"></div></div>
+      <div class="sun-wrap"><svg id="sun" viewBox="0 0 760 760" role="group" aria-label="Sunburst taksonomi segmentasi"></svg><div class="sun-center" id="sun-center" aria-hidden="true"></div></div>
+      <details class="list"><summary>Tampilan daftar (tabel)</summary><div id="tax-list"></div></details>
+      <details class="list"><summary>Tabel perbandingan 16 keluarga (dibawa dari peta lama)</summary><p class="muted">Isi peta lama, belum diverifikasi ulang [Interpretasi]. Klik nama untuk laci rincian.</p><div class="cmp-wrap" id="cmp"></div></details>
+    </div>
+  </section>
+
+  <section id="pohon" class="block">
+    <div class="head reveal"><p class="eyebrow">4 · Pohon &amp; mind map</p><h2>Peta yang sama, dibaca sebagai pohon</h2>
+      <p>Enam cara melihat: pohon, menurut tugas (di sinilah segmentasi semantik berada), mind map, pohon semantik dari survei literatur, silsilah algoritma, dan kuadran kebutuhan label. Tiap tab diberi penjelasan pola gambarnya di bawah diagram.</p></div>
+    <div class="pv reveal">
+      <div class="pv-bar"><div class="seg" id="pv-tabs" role="tablist" aria-label="Tampilan pohon"></div>
+        <div class="pv-tools" id="pv-tools"><button type="button" class="btn small" id="pv-open">Buka semua</button><button type="button" class="btn small" id="pv-close">Tutup ke kelompok</button></div></div>
+      <p class="note" id="pv-note" aria-live="polite"></p>
+      <div class="pv-wrap"><svg id="pv-svg" role="group" aria-label="Pohon taksonomi"></svg></div>
+      <div class="pv-read" id="pv-read"></div>
+      <div class="pv-ref" id="pv-ref" hidden></div>
+    </div>
+  </section>
+
+  <section id="literatur" class="block">
+    <div class="head reveal"><p class="eyebrow">5 · Pembanding</p><h2>Bagaimana literatur menyusun taksonomi segmentasi?</h2>
+      <p>Empat susunan dari paper yang sudah dibaca (gambar atau teksnya). Kolom keterbatasan adalah [Interpretasi] saya, kecuali yang dikutip dari penulis sendiri.</p></div>
+    <div class="ref-grid" id="reftax"></div>
+  </section>
+
+  <section id="peluang" class="block">
+    <div class="head reveal"><p class="eyebrow">6 · Peluang</p><h2>Dari taksonomi ke pertanyaan riset</h2>
+      <p>Angka = jumlah sumber yang sudah tertaut di repo; 0 berarti belum dipetakan, bukan belum diteliti. Semua hipotesis berlabel [Dugaan] dan belum bukti novelty.</p></div>
+    <div class="corr" id="mekanisme">
+<h3>Dari kelemahan teknik ke mekanisme perbaikan</h3>
+<p><strong>[Keputusan terkonfirmasi - 20 November 2026]</strong> Arah penelusuran yang disepakati Farid: temukan kelemahan mendasar teknik segmentasi, jelaskan penyebabnya, kembangkan mekanisme perbaikan, lalu uji konsistensi manfaatnya pada beberapa bidang dengan karakter citra berbeda. Teknik adalah kontribusi utama; bidang aplikasi menjadi tempat pengujian. Mekanisme dan topik final belum dipilih.</p>
+<ol class="riset-alur" aria-label="Alur penelusuran masalah disertasi">
+<li><strong>1 - Kelemahan</strong><p>Apa yang gagal, pada kondisi apa, dan bagaimana mengukurnya?</p></li>
+<li><strong>2 - Penyebab</strong><p>Faktor apa yang menjelaskan kegagalan? Uji melalui eksperimen terkontrol.</p></li>
+<li><strong>3 - Mekanisme</strong><p>Komponen atau aturan apa yang dapat mengatasi penyebab tersebut?</p></li>
+<li><strong>4 - Uji lintas bidang</strong><p>Apakah manfaat konsisten, kapan gagal, dan berapa biaya komputasinya?</p></li></ol>
+<p><strong>[Usulan]</strong> Buka jalur berikut untuk menelusuri contoh. Penyebab masih <strong>[Dugaan]</strong>; mekanisme adalah pendekatan untuk dipelajari, bukan klaim kebaruan atau solusi yang sudah terbukti.</p>
+<details class="list"><summary>Batas objek kabur atau terputus</summary><p><strong>Kelemahan yang dicari:</strong> Kesalahan batas pada kontras rendah, tekstur mirip, atau noise.</p><p><strong>[Dugaan] Penyebab:</strong> Detail lokal mungkin hilang saat resolusi fitur berkurang.</p><p><strong>[Usulan] Mekanisme:</strong> Pembobotan adaptif antara konteks global dan detail batas.</p><p><strong>[Usulan] Pengujian:</strong> Ablasi komponen konteks/detail; ukur Boundary F1 dan IoU pada tingkat kontras dan noise yang dikontrol.</p><p><strong>Telusuri keluarga:</strong> <a href="#n=edge">Deteksi tepi</a> &middot; <a href="#n=act">Active contour & variasional</a> &middot; <a href="#n=unet">U-Net & encoder-decoder</a></p><p class="note">Bukti yang masih diperlukan: paper primer tentang kegagalan, eksperimen penyebab, dan pembandingan dengan metode terdekat. Belum menjadi celah disertasi yang terverifikasi.</p></details>
+<details class="list"><summary>Objek kecil, tipis, dan berbagai skala</summary><p><strong>Kelemahan yang dicari:</strong> Objek kecil hilang atau bagian tipis terputus ketika skala berubah.</p><p><strong>[Dugaan] Penyebab:</strong> Resolusi representasi mungkin tidak sesuai dengan ukuran objek.</p><p><strong>[Usulan] Mekanisme:</strong> Pemilihan dan fusi fitur multiskala yang adaptif.</p><p><strong>[Usulan] Pengujian:</strong> Ablasi mekanisme skala; ukur hasil per ukuran objek dan keterhubungan, selain skor agregat.</p><p><strong>Telusuri keluarga:</strong> <a href="#n=cnn">CNN semantic</a> &middot; <a href="#n=unet">U-Net & encoder-decoder</a> &middot; <a href="#n=trf">Transformer</a></p><p class="note">Bukti yang masih diperlukan: paper primer tentang kegagalan, eksperimen penyebab, dan pembandingan dengan metode terdekat. Belum menjadi celah disertasi yang terverifikasi.</p></details>
+<details class="list"><summary>Ketergantungan pada banyak label</summary><p><strong>Kelemahan yang dicari:</strong> Kinerja turun ketika anotasi berkurang atau pseudo-label keliru.</p><p><strong>[Dugaan] Penyebab:</strong> Kesalahan pseudo-label mungkin diperkuat selama pelatihan.</p><p><strong>[Usulan] Mekanisme:</strong> Penyaringan atau pembobotan pseudo-label berdasarkan konsistensi dan ketidakpastian.</p><p><strong>[Usulan] Pengujian:</strong> Samakan anggaran anotasi; variasikan noise label; ukur kualitas, biaya anotasi, serta manfaat tiap komponen.</p><p><strong>Telusuri keluarga:</strong> <a href="#n=semi">Semi-supervised</a> &middot; <a href="#n=weak">Weakly-supervised</a> &middot; <a href="#n=sam">SAM (Segment Anything)</a></p><p class="note">Bukti yang masih diperlukan: paper primer tentang kegagalan, eksperimen penyebab, dan pembandingan dengan metode terdekat. Belum menjadi celah disertasi yang terverifikasi.</p></details>
+<details class="list"><summary>Kinerja berubah antarbidang</summary><p><strong>Kelemahan yang dicari:</strong> Manfaat teknik tidak konsisten pada jenis citra yang berbeda.</p><p><strong>[Dugaan] Penyebab:</strong> Representasi mungkin terlalu mengandalkan tekstur atau statistik data asal.</p><p><strong>[Usulan] Mekanisme:</strong> Pemisahan informasi yang stabil dan spesifik domain, atau normalisasi adaptif.</p><p><strong>[Usulan] Pengujian:</strong> Bedakan algoritma sama yang dilatih ulang per bidang dari model yang diuji pada bidang baru tanpa pelatihan ulang. Gunakan protokol yang setara dalam setiap skenario.</p><p><strong>Telusuri keluarga:</strong> <a href="#n=dg">Domain generalization</a> &middot; <a href="#n=uda">Domain adaptation</a></p><p class="note">Bukti yang masih diperlukan: paper primer tentang kegagalan, eksperimen penyebab, dan pembandingan dengan metode terdekat. Belum menjadi celah disertasi yang terverifikasi.</p></details>
+<section aria-labelledby="rq-title" id="pertanyaan-riset">
+<h4 id="rq-title">Setelah tree terisi: rumuskan pertanyaan penelitian</h4>
+<p><strong>[Usulan]</strong> Isi X, Y, dan M berdasarkan bukti pada tree: keluarga metode, kegagalan yang berulang, dugaan penyebab, mekanisme, serta rancangan pengujian. Rumusan berikut adalah kerangka kerja; keluarga metode dan mekanisme final belum dipilih.</p>
+<ol>
+<li><strong>RQ1.</strong> Kegagalan apa yang konsisten muncul pada keluarga metode X dan Y, dan bagaimana mengukurnya?</li>
+<li><strong>RQ2.</strong> Apakah mekanisme M mengurangi kegagalan itu dibandingkan baseline yang setara?</li>
+<li><strong>RQ3.</strong> Apakah selisih manfaatnya bertahan pada domain yang sengaja dipilih berbeda pada sumbu tertentu?</li>
+</ol>
+<details class="list"><summary>Operasionalkan pertanyaan sebelum eksperimen</summary>
+<p><strong>RQ1 - Definisi kegagalan:</strong> tentukan kondisi pemicu, unit analisis, metrik, dan kriteria konsistensi sebelum menguji. Uji dugaan penyebab melalui intervensi atau ablasi terkontrol; pola kegagalan saja belum membuktikan penyebab.</p>
+<p><strong>RQ2 - Baseline setara:</strong> samakan data, pembagian latih/uji, praproses, dan anggaran penyetelan; kendalikan backbone, pra-latihan, kapasitas, serta komputasi yang relevan. Laporkan perbedaan yang tidak dapat disamakan. Bandingkan dengan dan tanpa M serta metode terdekat.</p>
+<p><strong>RQ3 - Sumbu domain:</strong> pilih dan ukur perbedaan, misalnya kontras, tekstur, ukuran objek, atau noise. Nama bidang saja belum menjelaskan perbedaan karakter citra. Catat faktor perancu dan ukur selisih terhadap baseline per domain, termasuk variasi antarulangan dan ketidakpastian estimasinya.</p>
+<p><strong>Skenario pengujian:</strong> tetapkan apakah algoritma yang sama dilatih ulang pada tiap domain, atau model digunakan pada domain baru tanpa pelatihan ulang. Pisahkan pelaporan keduanya bila keduanya diuji.</p>
+</details>
+</section>
+<p><strong>Gerbang kelayakan:</strong> bukti masalah berulang, penyebab yang teruji, perbedaan dari penelitian terdekat, serta data dan komputasi yang memadai. Bidang pengujian dipilih berdasarkan variasi karakter citra yang hendak diuji.</p>
+<p class="note">Matriks dan hipotesis lama di bawah tetap menjadi bahan penelusuran, bukan prioritas riset yang telah dipilih. Jumlah sumber bukan ukuran besar celah penelitian.</p></div>
+    <div class="mx-wrap reveal"><table class="mx" id="mx"></table></div>
+    <div class="hyps" id="hyps"></div>
+    <div class="imp reveal" id="imp"></div>
+  </section>
+
+  <section id="sumber" class="block">
+    <div class="head reveal"><p class="eyebrow">7 · Sumber</p><h2>Seberapa kuat tiap rujukan?</h2>
+      <p>"Metadata cocok" = judul, tahun, penulis pertama cocok di Crossref/arXiv; bukan berarti isi dibaca.</p></div>
+    <div class="src-tools"><label class="sr" for="sq">Cari sumber</label><input id="sq" type="search" placeholder="Cari judul atau penulis…" autocomplete="off"><div id="sf" class="chips"></div></div>
+    <ul class="srcs" id="srcs"></ul>
+    <div class="corr reveal"><h3>Koreksi terhadap peta lama</h3><ul id="corr"></ul></div>
+  </section>
+  <section id="glosarium" class="block">
+    <div class="head reveal"><p class="eyebrow">8 · Glosarium</p><h2>Istilah dasar</h2>
+      <p>Dibawa dari peta lama; definisi belum diverifikasi ke sumber primer [Interpretasi].</p></div>
+    <dl class="glos reveal" id="glos"></dl>
+  </section>
+</main>
+
+<footer class="foot"><p>Draf orientasi · <strong>[Usulan]/[Interpretasi]</strong>, bukan hasil SLR dan bukan taksonomi final. Penjelasan cara kerja adalah pengetahuan umum penyusun; sumber primer belum dibaca isi penuhnya kecuali tertulis. Tidak ada klaim kelengkapan atau novelty.</p></footer>
+
+<div class="scrim" id="scrim" hidden></div>
+<aside class="drawer" id="drawer" role="dialog" aria-modal="true" aria-labelledby="dr-title" hidden tabindex="-1">
+  <div class="dr-head"><div><span class="gtag" id="dr-tag"></span><h2 id="dr-title"></h2><p class="muted" id="dr-per"></p></div><button type="button" class="icon" id="dr-close" aria-label="Tutup rincian">✕</button></div>
+  <div class="tabs" id="dr-tabs" role="tablist"></div>
+  <div class="dr-body" id="dr-body"></div>
+</aside>
+</body>
+</html>

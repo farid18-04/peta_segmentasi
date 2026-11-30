@@ -1,0 +1,20 @@
+1
+00:00:00,100 --> 00:00:08,036
+Bayangkan setiap titik sudah diberi tebakan nama, tetapi ada beberapa yang jelas keliru, misalnya satu titik air di tengah hutan.
+
+2
+00:00:07,986 --> 00:00:13,013
+Cara ini memakai satu aturan: titik yang bertetangga cenderung bernama sama.
+
+3
+00:00:13,013 --> 00:00:18,788
+Komputer mencari susunan nama yang cocok dengan tebakan awal sekaligus rapi terhadap tetangganya.
+
+4
+00:00:18,788 --> 00:00:22,972
+Hasilnya, bintik-bintik kecil yang keliru dirapikan.
+
+5
+00:00:22,972 --> 00:00:27,485
+Tetapi aturan yang sama bisa menghapus objek kecil yang sebenarnya ada.
+

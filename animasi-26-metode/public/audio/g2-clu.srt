@@ -1,0 +1,28 @@
+1
+00:00:00,100 --> 00:00:06,839
+Sekarang kita mengelompokkan titik gambar menurut cirinya, misalnya warna, bukan hanya menurut letaknya.
+
+2
+00:00:06,789 --> 00:00:13,342
+Setiap titik menjadi satu titik di sebuah bidang ciri, dan titik yang berdekatan di bidang itu dikelompokkan.
+
+3
+00:00:13,342 --> 00:00:17,460
+Kita tentukan dulu jumlah kelompoknya, misalnya tiga.
+
+4
+00:00:17,460 --> 00:00:26,026
+Komputer menaruh tiga pusat, memindahkan tiap titik ke pusat terdekat, menggeser pusat ke tengah kelompoknya, lalu mengulang sampai stabil.
+
+5
+00:00:26,026 --> 00:00:30,801
+Ini seperti mengelompokkan kancing menurut warna tanpa tahu nama warnanya.
+
+6
+00:00:30,801 --> 00:00:35,761
+Ada versi lunak yang membolehkan satu titik berpihak sebagian ke beberapa kelompok.
+
+7
+00:00:35,761 --> 00:00:42,736
+Kekurangannya, cara dasar mengabaikan letak titik di gambar, sehingga hasilnya bisa kasar dan berbintik.
+

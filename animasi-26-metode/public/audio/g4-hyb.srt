@@ -1,0 +1,16 @@
+1
+00:00:00,100 --> 00:00:08,260
+Cara hibrida menggabungkan dua kekuatan: jaringan konvolusi yang teliti pada detail dekat, dan Transformer yang melihat gambaran besar.
+
+2
+00:00:08,210 --> 00:00:15,236
+Contohnya model yang memakai Transformer sebagai pembaca gambar, lalu dekoder berbentuk U untuk mengembalikan ukuran.
+
+3
+00:00:15,236 --> 00:00:18,814
+Tujuannya seimbang antara detail dan konteks.
+
+4
+00:00:18,814 --> 00:00:25,223
+Namun rancangannya sering berat dan sangat beragam, jadi klaim peningkatan perlu dilihat dengan hati-hati.
+

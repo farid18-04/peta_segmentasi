@@ -1,0 +1,24 @@
+1
+00:00:00,100 --> 00:00:04,443
+Sekarang bayangkan kita tidak punya gambar dari tempat baru sama sekali.
+
+2
+00:00:04,393 --> 00:00:12,078
+Generalisasi domain melatih model agar tetap bekerja pada tempat atau kondisi yang belum pernah dilihat, tanpa mengakses data target.
+
+3
+00:00:12,078 --> 00:00:19,353
+Bedanya dengan adaptasi, adaptasi boleh melihat gambar target tanpa tanda, sedangkan generalisasi tidak.
+
+4
+00:00:19,353 --> 00:00:25,697
+Caranya, antara lain, membuat model terbiasa dengan banyak variasi tampilan saat dilatih.
+
+5
+00:00:25,697 --> 00:00:28,696
+Ini lebih sulit dan tidak ada jaminan.
+
+6
+00:00:28,696 --> 00:00:34,196
+Di peta kita, kelompok ini masih berupa konsep, belum ada algoritma tercatat.
+

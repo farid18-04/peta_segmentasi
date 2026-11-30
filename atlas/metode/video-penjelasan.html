@@ -1,0 +1,191 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Video Penjelasan: Memahami Segmentasi Citra dalam Dua Menit</title>
+<meta name="description" content="Pemutar animasi interaktif dan berkas video MP4 (142 detik, bersuara): Memahami segmentasi citra dalam dua menit.">
+<link rel="stylesheet" href="../atlas.css">
+<link rel="stylesheet" href="metode.css">
+<style>
+  .vplayer-box {
+    border: 1px solid var(--line);
+    border-radius: var(--r);
+    background: var(--surface);
+    box-shadow: var(--shadow);
+    padding: 18px;
+    margin-bottom: 28px;
+  }
+  .stage-grid {
+    display: grid;
+    grid-template-columns: 1.35fr 0.65fr;
+    gap: 18px;
+    align-items: start;
+  }
+  @media (max-width: 900px) {
+    .stage-grid {
+      grid-template-columns: 1fr;
+    }
+  }
+  .cv-stage {
+    border-radius: 14px;
+    overflow: hidden;
+    border: 1px solid var(--line);
+    background: #140b1c;
+    position: relative;
+  }
+  .cv-stage canvas, .cv-stage video {
+    display: block;
+    width: 100%;
+    height: auto;
+  }
+  .sub-box {
+    margin-top: 12px;
+    padding: 12px 16px;
+    border-radius: 12px;
+    background: color-mix(in srgb, var(--brand-2) 22%, var(--surface));
+    border: 1px solid color-mix(in srgb, var(--brand-2) 65%, var(--line));
+    font-size: 0.96rem;
+    font-weight: 500;
+    color: var(--ink);
+    min-height: 64px;
+  }
+  .vctrl-bar {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    align-items: center;
+    margin-top: 12px;
+  }
+  .vctrl-bar button, .vctrl-bar a {
+    border: 1px solid var(--line);
+    background: var(--raised);
+    color: var(--ink);
+    padding: 8px 14px;
+    border-radius: 999px;
+    font: inherit;
+    font-size: 0.86rem;
+    font-weight: 600;
+    cursor: pointer;
+    text-decoration: none;
+  }
+  .vctrl-bar button.primary {
+    background: var(--brand);
+    color: var(--accent-ink);
+    border-color: var(--brand);
+  }
+  .vctrl-bar input[type="range"] {
+    flex: 1;
+    min-width: 160px;
+    accent-color: var(--brand);
+  }
+  .seg-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: grid;
+    gap: 8px;
+  }
+  .seg-btn {
+    width: 100%;
+    text-align: left;
+    padding: 10px 12px;
+    border-radius: 12px;
+    border: 1px solid var(--line);
+    background: var(--raised);
+    color: var(--ink);
+    font: inherit;
+    font-size: 0.85rem;
+    cursor: pointer;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 8px;
+  }
+  .seg-btn[aria-current="true"] {
+    border-color: var(--brand);
+    background: color-mix(in srgb, var(--brand) 14%, var(--surface));
+    font-weight: 700;
+  }
+  .seg-time {
+    font-variant-numeric: tabular-nums;
+    font-size: 0.78rem;
+    color: var(--muted);
+  }
+  .mp4-section {
+    border: 1px solid var(--line);
+    border-radius: var(--r);
+    background: var(--surface);
+    box-shadow: var(--shadow);
+    padding: 18px;
+  }
+</style>
+<script src="../../taksonomi-segmentasi/data.js" defer></script>
+<script src="video-penjelasan.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Lewati ke isi utama</a>
+
+<header class="nav" id="nav">
+  <a class="brand" href="index.html" aria-label="Kembali ke Galeri 26 Metode">
+    <span class="logo" aria-hidden="true"></span>Video · Segmentasi 2 Menit
+  </a>
+  <nav class="nav-links" aria-label="Navigasi halaman">
+    <a href="../index.html">← Atlas Utama</a>
+    <a href="index.html">Galeri 26 Metode</a>
+    <a href="#animasi">1. Pemutar Animasi Interaktif</a>
+    <a href="#berkas-mp4">2. Video MP4</a>
+  </nav>
+  <button type="button" id="theme" class="icon" aria-label="Ganti tema terang atau gelap"><span aria-hidden="true">◐</span></button>
+</header>
+
+<main id="main">
+  <section class="hero-head">
+    <p class="eyebrow">Video Penjelasan 90–120 Detik · [Usulan] / [Interpretasi]</p>
+    <h1>Memahami Segmentasi Citra dalam Dua Menit</h1>
+    <p class="lead">Tersedia dalam dua bentuk: (1) pemutar kanvas interaktif per segmen dengan teks narasi dan suara pembaca browser, serta (2) berkas video <code>video-penjelasan-segmentasi.mp4</code> yang dapat diputar atau diunduh langsung.</p>
+  </section>
+
+  <section id="animasi" class="vplayer-box" aria-label="Pemutar animasi interaktif">
+    <div class="stage-grid">
+      <div>
+        <div class="cv-stage">
+          <canvas id="vid-cv" width="960" height="540" role="img" aria-label="Kanvas visualisasi video penjelasan segmentasi citra"></canvas>
+        </div>
+        <div class="sub-box" id="sub-text" aria-live="polite"></div>
+        <div class="vctrl-bar">
+          <button type="button" class="primary" id="btn-play">▶ Putar Animasi</button>
+          <button type="button" id="btn-tts" aria-pressed="true">🔊 Suara TTS: Aktif</button>
+          <input type="range" id="time-scrub" min="0" max="115" step="0.2" value="0" aria-label="Posisi waktu video dalam detik">
+          <span class="seg-time" id="time-label">0:00 / 1:55</span>
+        </div>
+      </div>
+      <div>
+        <h2 style="font-size:1.05rem;margin:0 0 10px">6 Segmen (Klik untuk lompat)</h2>
+        <ul class="seg-list" id="seg-list"></ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="berkas-mp4" class="mp4-section" aria-label="Pemutar berkas video MP4">
+    <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px;margin-bottom:12px">
+      <div>
+        <h2 style="font-size:1.25rem;margin:0">Berkas Video MP4 Remotion (1280×720, 142 detik, 30 fps, suara Indonesia id-ID)</h2>
+        <p style="margin:4px 0 0;color:var(--ink2);font-size:0.88rem">Dapat diputar langsung di bawah ini atau dibuka dari folder <code>peta segmentasi/video/out/atlas.mp4</code>.</p>
+      </div>
+      <a class="vid-link" href="../../video/out/atlas.mp4" download="atlas-segmentasi.mp4" style="padding:8px 16px;border-radius:999px;border:1px solid var(--brand);text-decoration:none;font-weight:700;color:var(--ink)">⬇ Unduh MP4 (atlas.mp4)</a>
+    </div>
+    <div class="cv-stage">
+      <video id="mp4-player" controls preload="metadata" width="960" height="540">
+        <source src="../../video/out/atlas.mp4" type="video/mp4">
+        Browser Anda tidak mendukung elemen video HTML5.
+      </video>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <p>Diselaraskan kata per kata dengan <code>taksonomi-segmentasi/data.js</code> (156 sumber: 101 metadata cocok, 44 register repo, 11 belum diverifikasi; dari 4 artikel pembanding di <code>artikel/</code>, hanya satu yang dibaca penuh, tiga lainnya sebagian). Tanpa klaim novelty atau angka eksperimen.</p>
+</footer>
+</body>
+</html>

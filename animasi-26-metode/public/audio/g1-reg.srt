@@ -1,0 +1,32 @@
+1
+00:00:00,100 --> 00:00:04,048
+Cara ketiga memisahkan gambar menjadi daerah-daerah.
+
+2
+00:00:03,998 --> 00:00:07,551
+Kita mulai dari satu titik awal yang disebut benih.
+
+3
+00:00:07,551 --> 00:00:13,051
+Lalu kita periksa titik-titik tetangganya: kalau cukup mirip, ikut bergabung.
+
+4
+00:00:13,051 --> 00:00:19,000
+Daerahnya melebar sedikit demi sedikit, dan berhenti ketika tetangganya sudah terlalu berbeda.
+
+5
+00:00:19,000 --> 00:00:27,302
+Ini mirip meneteskan tinta di kertas basah, tetapi komputer tidak merembes, ia memeriksa tetangga satu per satu dengan aturan kemiripan.
+
+6
+00:00:27,302 --> 00:00:33,578
+Ada juga cara lain, yaitu membagi gambar menjadi blok, lalu menggabungkan blok yang serupa.
+
+7
+00:00:33,578 --> 00:00:37,525
+Kelebihannya, hasilnya berupa daerah yang utuh.
+
+8
+00:00:37,525 --> 00:00:42,196
+Kekurangannya, hasil sangat bergantung pada titik awal yang dipilih.
+

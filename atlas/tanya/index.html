@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Tanya Atlas · Atlas Segmentasi</title>
+<meta name="description" content="Tanya jawab tanpa AI generatif: jawaban disusun dari kutipan data Atlas Segmentasi, lengkap dengan sumber dan label klaim.">
+<link rel="stylesheet" href="../atlas.css">
+<link rel="stylesheet" href="tanya.css">
+<script src="../../taksonomi-segmentasi/data.js" defer></script>
+<script src="../slr/slr.js" defer></script>
+<script src="tanya.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Lewati ke isi utama</a>
+<header class="nav"><a class="brand" href="../index.html" aria-label="Kembali ke Atlas"><span class="logo" aria-hidden="true"></span>← Atlas Segmentasi</a>
+  <nav aria-label="Halaman"><a href="../index.html#taksonomi">Taksonomi</a><a href="../index.html#peluang">Peluang</a><a href="../index.html#sumber">Sumber</a><a href="../slr/index.html">Tabel SLR</a></nav>
+  <button type="button" id="theme" class="icon" aria-label="Ganti tema terang atau gelap"><span aria-hidden="true">◐</span></button></header>
+<main id="main" class="tanya">
+  <div class="head"><p class="eyebrow">Tanya Atlas · tingkat A</p><h1>Tanyakan isi Atlas, dapatkan kutipannya.</h1>
+    <p class="lead">Halaman ini mencari potongan data Atlas (keluarga metode, hipotesis, sumber, Tabel SLR, glosarium, linimasa) lalu menyusunnya dengan templat kalimat tetap. Setiap jawaban menyertakan label klaim, dasar jawaban, dan sumber.</p></div>
+  <p class="disclaimer" role="note"><b>Bukan AI generatif.</b> Jawaban disusun dari data Atlas yang diberi label; bisa salah bila datanya salah atau belum dibaca.</p>
+
+  <form id="tanya-form" class="ask" role="search" aria-label="Tanya Atlas" autocomplete="off">
+    <label for="q">Pertanyaan</label>
+    <div class="ask-row">
+      <input id="q" name="q" type="search" maxlength="300" placeholder="Mis. Apa kelemahan K-Means?" aria-describedby="q-help">
+      <button type="submit" class="btn primary">Tanya</button>
+    </div>
+    <p id="q-help" class="muted small">Tekan Enter untuk bertanya; tombol <kbd>/</kbd> memindahkan fokus ke kotak ini. Satu pertanyaan per kali bekerja paling baik.</p>
+  </form>
+
+  <div class="examples">
+    <p class="muted small" id="contoh-l">Contoh pertanyaan:</p>
+    <div class="chips" id="contoh" role="group" aria-labelledby="contoh-l">
+      <button type="button">Apa beda U-Net dan Transformer?</button>
+      <button type="button">Apa gap penelitian menurut SLR longsor?</button>
+      <button type="button">Siapa pengusul Otsu dan kapan?</button>
+      <button type="button">Sumber apa yang membahas domain generalization?</button>
+      <button type="button">Apa kelemahan K-Means?</button>
+      <button type="button">Jelaskan segmentasi semantik</button>
+      <button type="button">Hipotesis apa tentang domain shift?</button>
+      <button type="button">Berapa mIoU menurut survei Schwonberg?</button>
+      <button type="button">Bagaimana cara kerja SAM 3?</button>
+      <button type="button">Sebutkan semua hipotesis</button>
+    </div>
+  </div>
+
+  <div class="bar"><p id="info" class="muted small"></p><button type="button" id="hapus" class="btn small" disabled>Hapus riwayat</button></div>
+  <p id="live" class="sr" aria-live="polite" role="status"></p>
+  <section id="jawaban" class="answers" aria-label="Jawaban, terbaru di atas"></section>
+</main>
+<footer class="foot"><p>Mesin pencari lokal (BM25 + deteksi maksud) di peramban Anda, tanpa jaringan. Label: [Interpretasi] narasi peta, [Dugaan] hipotesis, tingkat baca untuk isi artikel SLR. Status sumber: metadata cocok, register, atau belum diverifikasi.</p></footer>
+</body>
+</html>

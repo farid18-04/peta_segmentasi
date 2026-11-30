@@ -1,0 +1,80 @@
+{
+ "mlf": {
+  "dur": 29.26,
+  "cues": [
+   {
+    "s": 0.1,
+    "e": 7.71,
+    "t": "Pada cara ini, manusia yang memutuskan ciri apa yang dihitung, misalnya warna, tekstur, dan bentuk."
+   },
+   {
+    "s": 7.66,
+    "e": 14.88,
+    "t": "Lalu sebuah pengklasifikasi belajar dari contoh potongan gambar yang sudah diberi nama, misalnya vegetasi atau tanah."
+   },
+   {
+    "s": 14.88,
+    "e": 19.5,
+    "t": "Setelah belajar, ia menebak nama untuk potongan gambar yang baru."
+   },
+   {
+    "s": 19.5,
+    "e": 24.96,
+    "t": "Kuncinya ada dua: contoh yang diberi nama, dan ciri yang dirancang manusia."
+   },
+   {
+    "s": 24.96,
+    "e": 29.26,
+    "t": "Kalau ciri yang dipilih kurang tepat, hasilnya pun kurang tepat."
+   }
+  ],
+  "text": "Pada cara ini, manusia yang memutuskan ciri apa yang dihitung, misalnya warna, tekstur, dan bentuk. Lalu sebuah pengklasifikasi belajar dari contoh potongan gambar yang sudah diberi nama, misalnya vegetasi atau tanah. Setelah belajar, ia menebak nama untuk potongan gambar yang baru. Kuncinya ada dua: contoh yang diberi nama, dan ciri yang dirancang manusia. Kalau ciri yang dipilih kurang tepat, hasilnya pun kurang tepat."
+ },
+ "crf": {
+  "dur": 27.48,
+  "cues": [
+   {
+    "s": 0.1,
+    "e": 8.04,
+    "t": "Bayangkan setiap titik sudah diberi tebakan nama, tetapi ada beberapa yang jelas keliru, misalnya satu titik air di tengah hutan."
+   },
+   {
+    "s": 7.99,
+    "e": 13.01,
+    "t": "Cara ini memakai satu aturan: titik yang bertetangga cenderung bernama sama."
+   },
+   {
+    "s": 13.01,
+    "e": 18.79,
+    "t": "Komputer mencari susunan nama yang cocok dengan tebakan awal sekaligus rapi terhadap tetangganya."
+   },
+   {
+    "s": 18.79,
+    "e": 22.97,
+    "t": "Hasilnya, bintik-bintik kecil yang keliru dirapikan."
+   },
+   {
+    "s": 22.97,
+    "e": 27.48,
+    "t": "Tetapi aturan yang sama bisa menghapus objek kecil yang sebenarnya ada."
+   }
+  ],
+  "text": "Bayangkan setiap titik sudah diberi tebakan nama, tetapi ada beberapa yang jelas keliru, misalnya satu titik air di tengah hutan. Cara ini memakai satu aturan: titik yang bertetangga cenderung bernama sama. Komputer mencari susunan nama yang cocok dengan tebakan awal sekaligus rapi terhadap tetangganya. Hasilnya, bintik-bintik kecil yang keliru dirapikan. Tetapi aturan yang sama bisa menghapus objek kecil yang sebenarnya ada."
+ },
+ "penutup": {
+  "dur": 9.2,
+  "cues": [
+   {
+    "s": 0.1,
+    "e": 5.34,
+    "t": "Dua cara ini sudah belajar dari contoh, tetapi ciri masih dirancang manusia."
+   },
+   {
+    "s": 5.29,
+    "e": 9.2,
+    "t": "Berikutnya, komputer belajar cirinya sendiri."
+   }
+  ],
+  "text": "Dua cara ini sudah belajar dari contoh, tetapi ciri masih dirancang manusia. Berikutnya, komputer belajar cirinya sendiri."
+ }
+}

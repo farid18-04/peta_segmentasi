@@ -1,0 +1,8 @@
+1
+00:00:00,100 --> 00:00:07,589
+Tiga cara tadi mengelompokkan, memotong, atau menggerakkan kurva, tanpa belajar dari contoh yang diberi nama.
+
+2
+00:00:07,539 --> 00:00:10,748
+Cara berikutnya mulai belajar dari contoh.
+

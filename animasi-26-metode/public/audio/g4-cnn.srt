@@ -1,0 +1,20 @@
+1
+00:00:00,100 --> 00:00:05,234
+Sekarang komputer belajar sendiri ciri yang berguna, bukan dirancang manusia.
+
+2
+00:00:05,184 --> 00:00:09,801
+Gambar masuk ke jaringan berlapis-lapis yang disebut jaringan konvolusi.
+
+3
+00:00:09,801 --> 00:00:16,197
+Lapisan awal mengenali hal sederhana seperti garis, lapisan berikutnya mengenali bentuk yang lebih rumit.
+
+4
+00:00:16,197 --> 00:00:23,842
+Pada segmentasi, jaringan itu langsung mengeluarkan peta nama untuk setiap titik, bukan satu nama untuk seluruh gambar.
+
+5
+00:00:23,842 --> 00:00:28,985
+Syaratnya, jaringan harus dilatih dengan banyak gambar yang sudah ditandai.
+

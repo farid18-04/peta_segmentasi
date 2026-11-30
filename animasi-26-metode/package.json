@@ -1,0 +1,20 @@
+{
+  "name": "animasi-26-metode",
+  "private": true,
+  "version": "0.0.1",
+  "scripts": {
+    "tts": "node tools/tts.cjs",
+    "studio": "remotion studio src/index.ts",
+    "render:g1": "remotion render src/index.ts G1 out/g1.mp4 --browser-executable=\"C:\\Program Files (x86)\\Microsoft\\Edge\\Application\\msedge.exe\""
+  },
+  "dependencies": {
+    "@remotion/cli": "4.0.250",
+    "react": "18.3.1",
+    "react-dom": "18.3.1",
+    "remotion": "4.0.250"
+  },
+  "devDependencies": {
+    "@types/react": "18.3.3",
+    "typescript": "5.5.4"
+  }
+}

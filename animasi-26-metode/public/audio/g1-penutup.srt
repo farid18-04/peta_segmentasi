@@ -1,0 +1,12 @@
+1
+00:00:00,100 --> 00:00:03,575
+Tiga cara ini sama-sama tidak tahu nama benda.
+
+2
+00:00:03,525 --> 00:00:07,169
+Mereka hanya memakai kecerahan dan kedekatan titik.
+
+3
+00:00:07,169 --> 00:00:12,697
+Cara berikutnya mengelompokkan titik berdasarkan kemiripan ciri, bukan hanya letaknya.
+

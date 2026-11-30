@@ -1,0 +1,20 @@
+1
+00:00:00,100 --> 00:00:05,877
+U-Net memadatkan gambar menjadi ringkasan, lalu memperluasnya kembali ke ukuran semula.
+
+2
+00:00:05,827 --> 00:00:11,038
+Jalur turun menangkap apa yang ada di gambar, jalur naik mengembalikan letaknya.
+
+3
+00:00:11,038 --> 00:00:16,472
+Jalan pintas di antara keduanya membawa detail halus ke jalur naik agar batas tidak kabur.
+
+4
+00:00:16,472 --> 00:00:19,128
+Bentuknya seperti huruf U.
+
+5
+00:00:19,128 --> 00:00:26,473
+Ia dikenal berhasil pada citra medis, dan dirancang agar bisa belajar dari contoh bertanda yang jumlahnya tidak terlalu banyak.
+

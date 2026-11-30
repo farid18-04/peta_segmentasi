@@ -1,0 +1,20 @@
+1
+00:00:00,100 --> 00:00:07,063
+Segment Anything Model, atau SAM, dilatih dengan lebih dari satu miliar mask pada sebelas juta gambar.
+
+2
+00:00:07,013 --> 00:00:10,103
+Kita tidak perlu menyebut nama objeknya.
+
+3
+00:00:10,103 --> 00:00:18,828
+Cukup beri petunjuk, yang disebut prompt, misalnya satu klik di atas objek atau sebuah kotak, dan model mengembalikan mask untuk objek itu.
+
+4
+00:00:18,828 --> 00:00:24,526
+Karena dilatih sangat luas, ia bisa dipakai pada banyak jenis gambar tanpa dilatih ulang.
+
+5
+00:00:24,526 --> 00:00:30,578
+Tetapi ia tidak otomatis tahu apa objeknya, dan hasilnya bisa meleset pada gambar yang sulit.
+

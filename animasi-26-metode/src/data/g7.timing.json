@@ -1,0 +1,100 @@
+{
+ "morf": {
+  "dur": 29.79,
+  "cues": [
+   {
+    "s": 0.1,
+    "e": 6.06,
+    "t": "Morfologi matematis memeriksa bentuk memakai sebuah cetakan kecil yang disebut elemen penstruktur."
+   },
+   {
+    "s": 6.01,
+    "e": 8.84,
+    "t": "Cetakan digeser ke seluruh mask."
+   },
+   {
+    "s": 8.84,
+    "e": 12.34,
+    "t": "Erosi mengikis tepi sehingga bintik kecil hilang."
+   },
+   {
+    "s": 12.34,
+    "e": 15.88,
+    "t": "Dilasi menggemukkan sehingga lubang kecil tertutup."
+   },
+   {
+    "s": 15.88,
+    "e": 19.48,
+    "t": "Gabungan keduanya membersihkan mask yang berantakan."
+   },
+   {
+    "s": 19.48,
+    "e": 25.79,
+    "t": "Ini jarang menjadi hasil akhir, tetapi sering dipakai untuk merapikan sebelum atau sesudah metode lain."
+   },
+   {
+    "s": 25.79,
+    "e": 29.79,
+    "t": "Cetakan yang terlalu besar bisa menghapus bagian yang penting."
+   }
+  ],
+  "text": "Morfologi matematis memeriksa bentuk memakai sebuah cetakan kecil yang disebut elemen penstruktur. Cetakan digeser ke seluruh mask. Erosi mengikis tepi sehingga bintik kecil hilang. Dilasi menggemukkan sehingga lubang kecil tertutup. Gabungan keduanya membersihkan mask yang berantakan. Ini jarang menjadi hasil akhir, tetapi sering dipakai untuk merapikan sebelum atau sesudah metode lain. Cetakan yang terlalu besar bisa menghapus bagian yang penting."
+ },
+ "sp": {
+  "dur": 24.79,
+  "cues": [
+   {
+    "s": 0.1,
+    "e": 6.6,
+    "t": "Superpiksel mengelompokkan titik-titik bertetangga yang mirip menjadi potongan kecil yang menempel pada batas benda."
+   },
+   {
+    "s": 6.55,
+    "e": 11.1,
+    "t": "Gambar dengan sangat banyak titik berubah menjadi beberapa ratus potongan."
+   },
+   {
+    "s": 11.1,
+    "e": 17.71,
+    "t": "Jadi langkah berikutnya bekerja lebih cepat, karena cukup mengurus potongan, bukan titik satu per satu."
+   },
+   {
+    "s": 17.71,
+    "e": 24.79,
+    "t": "Tetapi hasil akhirnya bergantung pada kualitas potongan, dan potongan yang salah memotong benda tidak bisa dipulihkan lagi."
+   }
+  ],
+  "text": "Superpiksel mengelompokkan titik-titik bertetangga yang mirip menjadi potongan kecil yang menempel pada batas benda. Gambar dengan sangat banyak titik berubah menjadi beberapa ratus potongan. Jadi langkah berikutnya bekerja lebih cepat, karena cukup mengurus potongan, bukan titik satu per satu. Tetapi hasil akhirnya bergantung pada kualitas potongan, dan potongan yang salah memotong benda tidak bisa dipulihkan lagi."
+ },
+ "penutup": {
+  "dur": 24.88,
+  "cues": [
+   {
+    "s": 0.1,
+    "e": 3.35,
+    "t": "Itulah dua puluh enam cara menandai gambar."
+   },
+   {
+    "s": 3.3,
+    "e": 11.66,
+    "t": "Ada yang memakai aturan sederhana, ada yang belajar dari contoh, ada yang bisa diberi petunjuk, dan ada yang hanya membantu merapikan."
+   },
+   {
+    "s": 11.66,
+    "e": 14.68,
+    "t": "Tidak ada satu cara yang selalu terbaik."
+   },
+   {
+    "s": 14.68,
+    "e": 19.37,
+    "t": "Pilihan bergantung pada gambar, data, dan tujuan."
+   },
+   {
+    "s": 19.37,
+    "e": 24.88,
+    "t": "Dan ingat: menandai area pada gambar belum berarti menilai bahaya atau risiko."
+   }
+  ],
+  "text": "Itulah dua puluh enam cara menandai gambar. Ada yang memakai aturan sederhana, ada yang belajar dari contoh, ada yang bisa diberi petunjuk, dan ada yang hanya membantu merapikan. Tidak ada satu cara yang selalu terbaik. Pilihan bergantung pada gambar, data, dan tujuan. Dan ingat: menandai area pada gambar belum berarti menilai bahaya atau risiko."
+ }
+}

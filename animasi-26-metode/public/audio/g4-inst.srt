@@ -1,0 +1,20 @@
+1
+00:00:00,100 --> 00:00:05,469
+Sejauh ini kita menandai jenis: jalan, pohon, mobil.
+
+2
+00:00:05,419 --> 00:00:08,367
+Tetapi bagaimana kalau ada dua mobil?
+
+3
+00:00:08,367 --> 00:00:14,710
+Segmentasi instance membedakan mobil pertama dari mobil kedua, masing-masing dengan maskernya sendiri.
+
+4
+00:00:14,710 --> 00:00:24,026
+Segmentasi panoptik menggabungkan keduanya: benda yang bisa dihitung dipisahkan satu per satu, sedangkan latar seperti langit dan jalan diberi nama jenisnya.
+
+5
+00:00:24,026 --> 00:00:28,919
+Ingat, ini nama sebuah tugas, bukan satu model tertentu.
+

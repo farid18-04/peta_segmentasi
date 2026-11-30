@@ -1,0 +1,17 @@
+# Kecualikan PDF berlisensi, arsip kerja, proyek video berat, dan draf lama di root (sesuai AGENTS.md)
+/artikel/
+/catatan-kerja/
+/video/
+/peta-segmentasi-metodologi/
+/peta-segmentasi-metodologi (1)/
+/peta-segmentasi-website/
+*.pdf
+*.zip
+*.md
+/index.html
+/index (1).html
+/index (2).html
+/script.js
+/script (1).js
+/styles.css
+/styles (1).css

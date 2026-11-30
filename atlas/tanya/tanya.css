@@ -1,0 +1,70 @@
+/* Tanya Atlas: memakai token warna dari ../atlas.css (terang/gelap lewat data-theme). */
+.tanya{max-width:920px;margin:0 auto;padding:110px 16px 40px}
+.tanya h1{font-size:clamp(1.7rem,3.6vw,2.5rem);font-weight:800;margin:.2em 0}
+.tanya .head{max-width:760px}
+.small{font-size:.84rem}
+.disclaimer{margin:20px 0 8px;padding:12px 16px;border:1px solid var(--line);border-left:5px solid var(--brand-3);border-radius:14px;background:var(--surface);color:var(--ink2)}
+.disclaimer b{color:var(--ink)}
+.ask{margin:18px 0 6px}
+.ask label{display:block;font-weight:700;margin-bottom:6px}
+.ask-row{display:flex;gap:8px;align-items:stretch}
+.ask-row input{flex:1;min-width:0;font:inherit;padding:12px 16px;border-radius:999px;border:1px solid var(--line);background:var(--raised);color:var(--ink)}
+.ask-row input:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
+.ask-row .btn{margin-top:0;align-self:auto}
+.ask p{margin:6px 0 0}
+kbd{font:inherit;font-size:.8em;padding:0 6px;border:1px solid var(--line);border-radius:6px;background:var(--raised)}
+.examples p{margin:12px 0 0}
+.examples .chips button{text-align:left}
+.bar{display:flex;flex-wrap:wrap;gap:8px 16px;align-items:center;justify-content:space-between;margin:14px 0 6px;border-top:1px solid var(--line);padding-top:10px}
+.bar p{margin:0}
+.bar .btn{margin-top:0}
+.bar .btn[disabled]{opacity:.5;cursor:not-allowed}
+.answers{display:flex;flex-direction:column;gap:16px;margin-top:8px}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:18px;box-shadow:var(--shadow);overflow:hidden}
+.card.none{border-left:5px solid var(--unv)}
+.card-h{padding:14px 18px 10px;border-bottom:1px solid var(--line);background:color-mix(in srgb,var(--brand) 5%,var(--surface))}
+.card-h .eyebrow{margin:0 0 4px;font-size:.7rem}
+.card-h h2{font-size:1.15rem;line-height:1.3;overflow-wrap:anywhere}
+.card-h .pill{display:inline-block;margin-top:8px}
+.card-b{padding:12px 18px 16px}
+.none-t{margin:4px 0;font-weight:800;color:var(--unv);font-size:1.05rem}
+.lead-a{margin:6px 0 10px;color:var(--ink)}
+.blk h3{font-size:.95rem;margin:14px 0 6px;color:var(--ink2)}
+.quotes{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:8px}
+.qt blockquote{margin:0;padding:8px 12px;border-left:3px solid var(--brand);background:color-mix(in srgb,var(--ink) 3%,transparent);border-radius:0 10px 10px 0;overflow-wrap:anywhere}
+.qt blockquote p{margin:0}
+.qt blockquote ul{margin:0;padding-left:1.1em}
+.meta{margin:4px 0 0 2px;display:flex;flex-wrap:wrap;gap:4px 10px;align-items:baseline;font-size:.78rem;color:var(--muted)}
+.meta a{color:var(--accent);font-weight:600}
+.lbl{font-weight:700;white-space:nowrap}
+.lbl.l-d{color:var(--unv)}.lbl.l-i{color:var(--rep)}.lbl.l-b{color:var(--good)}.lbl.l-o{color:var(--ink2)}
+.from{overflow-wrap:anywhere}
+.qnote{flex-basis:100%;color:var(--unv);font-weight:600}
+.notes{margin:12px 0 0;padding-left:1.1em;color:var(--ink2);font-size:.88rem}
+.sugg{margin-top:12px}.sugg p{margin:0;font-weight:600;font-size:.9rem}
+.srcs-a h3,.basis summary{font-size:.95rem;margin:16px 0 6px}
+.srcs-a ul{margin:0;padding-left:1.1em;font-size:.86rem;display:flex;flex-direction:column;gap:6px}
+.srcs-a li{overflow-wrap:anywhere}
+.srcs-a a{color:var(--accent)}
+.srcs-a code,.basis code{font-size:.78rem;margin-left:6px;color:var(--muted)}
+.sn{display:block;color:var(--muted);font-size:.78rem}
+.badge.st-v{color:var(--good)}.badge.st-r{color:var(--rep)}.badge.st-u{color:var(--unv)}
+.basis{margin-top:10px;border-top:1px dashed var(--line);padding-top:4px}
+.basis summary{cursor:pointer;font-weight:700;color:var(--ink2)}
+.basis ol{margin:6px 0 0;padding-left:1.4em;font-size:.82rem;color:var(--ink2)}
+.basis li{overflow-wrap:anywhere}
+.links{display:flex;flex-wrap:wrap;gap:6px;margin:12px 0 0}
+.links .btn{margin-top:0}
+.tw{overflow-x:auto;border:1px solid var(--line);border-radius:12px}
+.cmp{border-collapse:collapse;width:100%;font-size:.85rem}
+.cmp th,.cmp td{padding:7px 10px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+.cmp thead th{background:var(--raised);font-size:.76rem;color:var(--ink2)}
+.warn{padding:12px 16px;border:1px solid var(--unv);border-radius:12px;color:var(--unv)}
+@media (max-width:520px){
+  .tanya{padding-top:96px}
+  .ask-row{flex-direction:column}
+  .ask-row .btn{justify-content:center}
+  .card-h,.card-b{padding-left:12px;padding-right:12px}
+  .nav nav{display:none}
+}
+@media (prefers-reduced-motion:reduce){.card,.btn{transition:none}}

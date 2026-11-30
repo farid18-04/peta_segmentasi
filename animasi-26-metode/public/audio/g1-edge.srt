@@ -1,0 +1,24 @@
+1
+00:00:00,100 --> 00:00:04,984
+Sekarang kita tidak bertanya apa isi tiap titik, tetapi di mana batasnya.
+
+2
+00:00:04,934 --> 00:00:09,248
+Di tepi rumah atau tepi jalan, kecerahan berubah dengan cepat.
+
+3
+00:00:09,248 --> 00:00:16,960
+Komputer menghitung seberapa cepat kecerahan berubah dari satu titik ke titik di sebelahnya, lalu menandai tempat perubahan yang paling besar.
+
+4
+00:00:16,960 --> 00:00:22,684
+Ibaratnya menelusuri garis pantai: batas darat dan laut terlihat dari perubahan warna.
+
+5
+00:00:22,684 --> 00:00:25,194
+Hasilnya berupa garis.
+
+6
+00:00:25,194 --> 00:00:30,367
+Garis itu sering putus-putus, jadi tidak otomatis menjadi daerah yang utuh.
+

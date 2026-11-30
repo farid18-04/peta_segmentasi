@@ -1,0 +1,199 @@
+{
+ "cnn": {
+  "dur": 28.98,
+  "cues": [
+   {
+    "s": 0.1,
+    "e": 5.23,
+    "t": "Sekarang komputer belajar sendiri ciri yang berguna, bukan dirancang manusia."
+   },
+   {
+    "s": 5.18,
+    "e": 9.8,
+    "t": "Gambar masuk ke jaringan berlapis-lapis yang disebut jaringan konvolusi."
+   },
+   {
+    "s": 9.8,
+    "e": 16.2,
+    "t": "Lapisan awal mengenali hal sederhana seperti garis, lapisan berikutnya mengenali bentuk yang lebih rumit."
+   },
+   {
+    "s": 16.2,
+    "e": 23.84,
+    "t": "Pada segmentasi, jaringan itu langsung mengeluarkan peta nama untuk setiap titik, bukan satu nama untuk seluruh gambar."
+   },
+   {
+    "s": 23.84,
+    "e": 28.98,
+    "t": "Syaratnya, jaringan harus dilatih dengan banyak gambar yang sudah ditandai."
+   }
+  ],
+  "text": "Sekarang komputer belajar sendiri ciri yang berguna, bukan dirancang manusia. Gambar masuk ke jaringan berlapis-lapis yang disebut jaringan konvolusi. Lapisan awal mengenali hal sederhana seperti garis, lapisan berikutnya mengenali bentuk yang lebih rumit. Pada segmentasi, jaringan itu langsung mengeluarkan peta nama untuk setiap titik, bukan satu nama untuk seluruh gambar. Syaratnya, jaringan harus dilatih dengan banyak gambar yang sudah ditandai."
+ },
+ "unet": {
+  "dur": 26.47,
+  "cues": [
+   {
+    "s": 0.1,
+    "e": 5.88,
+    "t": "U-Net memadatkan gambar menjadi ringkasan, lalu memperluasnya kembali ke ukuran semula."
+   },
+   {
+    "s": 5.83,
+    "e": 11.04,
+    "t": "Jalur turun menangkap apa yang ada di gambar, jalur naik mengembalikan letaknya."
+   },
+   {
+    "s": 11.04,
+    "e": 16.47,
+    "t": "Jalan pintas di antara keduanya membawa detail halus ke jalur naik agar batas tidak kabur."
+   },
+   {
+    "s": 16.47,
+    "e": 19.13,
+    "t": "Bentuknya seperti huruf U."
+   },
+   {
+    "s": 19.13,
+    "e": 26.47,
+    "t": "Ia dikenal berhasil pada citra medis, dan dirancang agar bisa belajar dari contoh bertanda yang jumlahnya tidak terlalu banyak."
+   }
+  ],
+  "text": "U-Net memadatkan gambar menjadi ringkasan, lalu memperluasnya kembali ke ukuran semula. Jalur turun menangkap apa yang ada di gambar, jalur naik mengembalikan letaknya. Jalan pintas di antara keduanya membawa detail halus ke jalur naik agar batas tidak kabur. Bentuknya seperti huruf U. Ia dikenal berhasil pada citra medis, dan dirancang agar bisa belajar dari contoh bertanda yang jumlahnya tidak terlalu banyak."
+ },
+ "trf": {
+  "dur": 34.24,
+  "cues": [
+   {
+    "s": 0.1,
+    "e": 4.51,
+    "t": "Transformer memotong gambar menjadi kepingan kecil yang disebut token."
+   },
+   {
+    "s": 4.46,
+    "e": 11.99,
+    "t": "Lalu setiap kepingan boleh memperhatikan semua kepingan lain sejak lapisan awal, jadi konteks seluruh gambar langsung tersedia."
+   },
+   {
+    "s": 11.99,
+    "e": 18.08,
+    "t": "Ibaratnya rapat di mana setiap orang boleh bicara dengan semua orang, bukan hanya tetangga di sebelahnya."
+   },
+   {
+    "s": 18.08,
+    "e": 20.83,
+    "t": "Kekuatannya konteks yang luas."
+   },
+   {
+    "s": 20.83,
+    "e": 25.95,
+    "t": "Kelemahannya butuh banyak data dan hitungannya cepat membesar saat kepingannya banyak."
+   },
+   {
+    "s": 25.95,
+    "e": 34.24,
+    "t": "Satu catatan: model dasar yang sering disebut, ViT, adalah model pengenal gambar, bukan metode segmentasi."
+   }
+  ],
+  "text": "Transformer memotong gambar menjadi kepingan kecil yang disebut token. Lalu setiap kepingan boleh memperhatikan semua kepingan lain sejak lapisan awal, jadi konteks seluruh gambar langsung tersedia. Ibaratnya rapat di mana setiap orang boleh bicara dengan semua orang, bukan hanya tetangga di sebelahnya. Kekuatannya konteks yang luas. Kelemahannya butuh banyak data dan hitungannya cepat membesar saat kepingannya banyak. Satu catatan: model dasar yang sering disebut, ViT, adalah model pengenal gambar, bukan metode segmentasi."
+ },
+ "hyb": {
+  "dur": 25.22,
+  "cues": [
+   {
+    "s": 0.1,
+    "e": 8.26,
+    "t": "Cara hibrida menggabungkan dua kekuatan: jaringan konvolusi yang teliti pada detail dekat, dan Transformer yang melihat gambaran besar."
+   },
+   {
+    "s": 8.21,
+    "e": 15.24,
+    "t": "Contohnya model yang memakai Transformer sebagai pembaca gambar, lalu dekoder berbentuk U untuk mengembalikan ukuran."
+   },
+   {
+    "s": 15.24,
+    "e": 18.81,
+    "t": "Tujuannya seimbang antara detail dan konteks."
+   },
+   {
+    "s": 18.81,
+    "e": 25.22,
+    "t": "Namun rancangannya sering berat dan sangat beragam, jadi klaim peningkatan perlu dilihat dengan hati-hati."
+   }
+  ],
+  "text": "Cara hibrida menggabungkan dua kekuatan: jaringan konvolusi yang teliti pada detail dekat, dan Transformer yang melihat gambaran besar. Contohnya model yang memakai Transformer sebagai pembaca gambar, lalu dekoder berbentuk U untuk mengembalikan ukuran. Tujuannya seimbang antara detail dan konteks. Namun rancangannya sering berat dan sangat beragam, jadi klaim peningkatan perlu dilihat dengan hati-hati."
+ },
+ "mam": {
+  "dur": 23.86,
+  "cues": [
+   {
+    "s": 0.1,
+    "e": 6.21,
+    "t": "Mamba adalah model urutan yang memperbarui sebuah catatan ringkas sambil menyapu urutan kepingan gambar."
+   },
+   {
+    "s": 6.16,
+    "e": 11.26,
+    "t": "Gagasannya menangkap hubungan jarak jauh tanpa membandingkan semua pasang kepingan."
+   },
+   {
+    "s": 11.26,
+    "e": 15.67,
+    "t": "Contohnya U-Mamba, yang diterapkan pada citra biomedis."
+   },
+   {
+    "s": 15.67,
+    "e": 23.86,
+    "t": "Ini masih sangat baru, dan di peta kita baru satu rujukan, jadi kita belum bisa menyimpulkan bahwa ia selalu lebih baik atau lebih murah."
+   }
+  ],
+  "text": "Mamba adalah model urutan yang memperbarui sebuah catatan ringkas sambil menyapu urutan kepingan gambar. Gagasannya menangkap hubungan jarak jauh tanpa membandingkan semua pasang kepingan. Contohnya U-Mamba, yang diterapkan pada citra biomedis. Ini masih sangat baru, dan di peta kita baru satu rujukan, jadi kita belum bisa menyimpulkan bahwa ia selalu lebih baik atau lebih murah."
+ },
+ "inst": {
+  "dur": 28.92,
+  "cues": [
+   {
+    "s": 0.1,
+    "e": 5.47,
+    "t": "Sejauh ini kita menandai jenis: jalan, pohon, mobil."
+   },
+   {
+    "s": 5.42,
+    "e": 8.37,
+    "t": "Tetapi bagaimana kalau ada dua mobil?"
+   },
+   {
+    "s": 8.37,
+    "e": 14.71,
+    "t": "Segmentasi instance membedakan mobil pertama dari mobil kedua, masing-masing dengan maskernya sendiri."
+   },
+   {
+    "s": 14.71,
+    "e": 24.03,
+    "t": "Segmentasi panoptik menggabungkan keduanya: benda yang bisa dihitung dipisahkan satu per satu, sedangkan latar seperti langit dan jalan diberi nama jenisnya."
+   },
+   {
+    "s": 24.03,
+    "e": 28.92,
+    "t": "Ingat, ini nama sebuah tugas, bukan satu model tertentu."
+   }
+  ],
+  "text": "Sejauh ini kita menandai jenis: jalan, pohon, mobil. Tetapi bagaimana kalau ada dua mobil? Segmentasi instance membedakan mobil pertama dari mobil kedua, masing-masing dengan maskernya sendiri. Segmentasi panoptik menggabungkan keduanya: benda yang bisa dihitung dipisahkan satu per satu, sedangkan latar seperti langit dan jalan diberi nama jenisnya. Ingat, ini nama sebuah tugas, bukan satu model tertentu."
+ },
+ "penutup": {
+  "dur": 9.48,
+  "cues": [
+   {
+    "s": 0.1,
+    "e": 4.23,
+    "t": "Keenamnya sama-sama belajar ciri sendiri dari banyak contoh."
+   },
+   {
+    "s": 4.18,
+    "e": 9.48,
+    "t": "Berikutnya, model besar yang sudah dilatih sangat luas dan bisa diberi petunjuk."
+   }
+  ],
+  "text": "Keenamnya sama-sama belajar ciri sendiri dari banyak contoh. Berikutnya, model besar yang sudah dilatih sangat luas dan bisa diberi petunjuk."
+ }
+}

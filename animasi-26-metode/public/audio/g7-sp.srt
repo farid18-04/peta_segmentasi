@@ -1,0 +1,16 @@
+1
+00:00:00,100 --> 00:00:06,601
+Superpiksel mengelompokkan titik-titik bertetangga yang mirip menjadi potongan kecil yang menempel pada batas benda.
+
+2
+00:00:06,551 --> 00:00:11,103
+Gambar dengan sangat banyak titik berubah menjadi beberapa ratus potongan.
+
+3
+00:00:11,103 --> 00:00:17,710
+Jadi langkah berikutnya bekerja lebih cepat, karena cukup mengurus potongan, bukan titik satu per satu.
+
+4
+00:00:17,710 --> 00:00:24,789
+Tetapi hasil akhirnya bergantung pada kualitas potongan, dan potongan yang salah memotong benda tidak bisa dipulihkan lagi.
+

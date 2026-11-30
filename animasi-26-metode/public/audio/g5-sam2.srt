@@ -1,0 +1,16 @@
+1
+00:00:00,100 --> 00:00:04,311
+SAM 2 memperluas gagasan prompt dari gambar diam ke video.
+
+2
+00:00:04,261 --> 00:00:12,026
+Kita menandai objek pada satu frame, lalu model mengikuti objek itu di frame berikutnya dengan bantuan memori tentang frame sebelumnya.
+
+3
+00:00:12,026 --> 00:00:16,761
+Jadi satu klik awal bisa menghasilkan mask yang bergerak sepanjang video.
+
+4
+00:00:16,761 --> 00:00:23,894
+Cara ini membantu, tetapi pada video yang objeknya tertutup atau berubah banyak, hasilnya tetap perlu diperiksa.
+

@@ -1,0 +1,178 @@
+{
+ "sam": {
+  "dur": 30.58,
+  "cues": [
+   {
+    "s": 0.1,
+    "e": 7.06,
+    "t": "Segment Anything Model, atau SAM, dilatih dengan lebih dari satu miliar mask pada sebelas juta gambar."
+   },
+   {
+    "s": 7.01,
+    "e": 10.1,
+    "t": "Kita tidak perlu menyebut nama objeknya."
+   },
+   {
+    "s": 10.1,
+    "e": 18.83,
+    "t": "Cukup beri petunjuk, yang disebut prompt, misalnya satu klik di atas objek atau sebuah kotak, dan model mengembalikan mask untuk objek itu."
+   },
+   {
+    "s": 18.83,
+    "e": 24.53,
+    "t": "Karena dilatih sangat luas, ia bisa dipakai pada banyak jenis gambar tanpa dilatih ulang."
+   },
+   {
+    "s": 24.53,
+    "e": 30.58,
+    "t": "Tetapi ia tidak otomatis tahu apa objeknya, dan hasilnya bisa meleset pada gambar yang sulit."
+   }
+  ],
+  "text": "Segment Anything Model, atau SAM, dilatih dengan lebih dari satu miliar mask pada sebelas juta gambar. Kita tidak perlu menyebut nama objeknya. Cukup beri petunjuk, yang disebut prompt, misalnya satu klik di atas objek atau sebuah kotak, dan model mengembalikan mask untuk objek itu. Karena dilatih sangat luas, ia bisa dipakai pada banyak jenis gambar tanpa dilatih ulang. Tetapi ia tidak otomatis tahu apa objeknya, dan hasilnya bisa meleset pada gambar yang sulit."
+ },
+ "samv": {
+  "dur": 29.12,
+  "cues": [
+   {
+    "s": 0.1,
+    "e": 4.83,
+    "t": "Setelah SAM terbit, banyak turunan dibuat untuk kebutuhan berbeda."
+   },
+   {
+    "s": 4.78,
+    "e": 8.72,
+    "t": "Ada yang mempertajam kualitas mask pada bentuk yang halus."
+   },
+   {
+    "s": 8.72,
+    "e": 13.51,
+    "t": "Ada yang dibuat lebih ringan agar bisa berjalan di ponsel atau perangkat kecil."
+   },
+   {
+    "s": 13.51,
+    "e": 16.64,
+    "t": "Ada yang disesuaikan untuk citra medis."
+   },
+   {
+    "s": 16.64,
+    "e": 22.45,
+    "t": "Kata turunan menutupi cara kerja yang berbeda-beda, jadi tiap nama perlu dibaca sendiri."
+   },
+   {
+    "s": 22.45,
+    "e": 29.12,
+    "t": "Di sini kita hanya melihat gambaran besarnya: lebih rapi, lebih ringan, atau lebih khusus."
+   }
+  ],
+  "text": "Setelah SAM terbit, banyak turunan dibuat untuk kebutuhan berbeda. Ada yang mempertajam kualitas mask pada bentuk yang halus. Ada yang dibuat lebih ringan agar bisa berjalan di ponsel atau perangkat kecil. Ada yang disesuaikan untuk citra medis. Kata turunan menutupi cara kerja yang berbeda-beda, jadi tiap nama perlu dibaca sendiri. Di sini kita hanya melihat gambaran besarnya: lebih rapi, lebih ringan, atau lebih khusus."
+ },
+ "sam2": {
+  "dur": 23.89,
+  "cues": [
+   {
+    "s": 0.1,
+    "e": 4.31,
+    "t": "SAM 2 memperluas gagasan prompt dari gambar diam ke video."
+   },
+   {
+    "s": 4.26,
+    "e": 12.03,
+    "t": "Kita menandai objek pada satu frame, lalu model mengikuti objek itu di frame berikutnya dengan bantuan memori tentang frame sebelumnya."
+   },
+   {
+    "s": 12.03,
+    "e": 16.76,
+    "t": "Jadi satu klik awal bisa menghasilkan mask yang bergerak sepanjang video."
+   },
+   {
+    "s": 16.76,
+    "e": 23.89,
+    "t": "Cara ini membantu, tetapi pada video yang objeknya tertutup atau berubah banyak, hasilnya tetap perlu diperiksa."
+   }
+  ],
+  "text": "SAM 2 memperluas gagasan prompt dari gambar diam ke video. Kita menandai objek pada satu frame, lalu model mengikuti objek itu di frame berikutnya dengan bantuan memori tentang frame sebelumnya. Jadi satu klik awal bisa menghasilkan mask yang bergerak sepanjang video. Cara ini membantu, tetapi pada video yang objeknya tertutup atau berubah banyak, hasilnya tetap perlu diperiksa."
+ },
+ "sam3": {
+  "dur": 28.01,
+  "cues": [
+   {
+    "s": 0.1,
+    "e": 3.21,
+    "t": "SAM 3 mengganti jenis petunjuknya."
+   },
+   {
+    "s": 3.16,
+    "e": 11.54,
+    "t": "Alih-alih klik atau kotak, kita boleh mengetik konsep, misalnya kata benda pendek seperti bus sekolah kuning, atau memberi contoh gambar."
+   },
+   {
+    "s": 11.54,
+    "e": 18.01,
+    "t": "Model lalu mendeteksi, memisahkan, dan melacak semua objek yang cocok dengan konsep itu."
+   },
+   {
+    "s": 18.01,
+    "e": 21.46,
+    "t": "Jadi kita bisa meminta semua rumah sekaligus."
+   },
+   {
+    "s": 21.46,
+    "e": 28.01,
+    "t": "Namun, konsep yang samar atau jarang tetap bisa keliru, dan itu perlu diuji pada data sendiri."
+   }
+  ],
+  "text": "SAM 3 mengganti jenis petunjuknya. Alih-alih klik atau kotak, kita boleh mengetik konsep, misalnya kata benda pendek seperti bus sekolah kuning, atau memberi contoh gambar. Model lalu mendeteksi, memisahkan, dan melacak semua objek yang cocok dengan konsep itu. Jadi kita bisa meminta semua rumah sekaligus. Namun, konsep yang samar atau jarang tetap bisa keliru, dan itu perlu diuji pada data sendiri."
+ },
+ "gdsam": {
+  "dur": 24.7,
+  "cues": [
+   {
+    "s": 0.1,
+    "e": 2.88,
+    "t": "Metode ini merangkai dua alat."
+   },
+   {
+    "s": 2.83,
+    "e": 8.83,
+    "t": "Alat pertama membaca kata, misalnya sungai, lalu menggambar kotak di tempat yang cocok."
+   },
+   {
+    "s": 8.83,
+    "e": 14.05,
+    "t": "Alat kedua, yaitu SAM, mengubah kotak itu menjadi mask yang rapi."
+   },
+   {
+    "s": 14.05,
+    "e": 18.83,
+    "t": "Cara merangkainya adalah gabungan praktis, bukan satu model tunggal."
+   },
+   {
+    "s": 18.83,
+    "e": 24.7,
+    "t": "Kesalahan alat pertama akan menurun ke alat kedua: kotak yang salah menghasilkan mask yang salah."
+   }
+  ],
+  "text": "Metode ini merangkai dua alat. Alat pertama membaca kata, misalnya sungai, lalu menggambar kotak di tempat yang cocok. Alat kedua, yaitu SAM, mengubah kotak itu menjadi mask yang rapi. Cara merangkainya adalah gabungan praktis, bukan satu model tunggal. Kesalahan alat pertama akan menurun ke alat kedua: kotak yang salah menghasilkan mask yang salah."
+ },
+ "penutup": {
+  "dur": 13.64,
+  "cues": [
+   {
+    "s": 0.1,
+    "e": 5.96,
+    "t": "Model besar ini bisa dipakai tanpa dilatih ulang, tetapi melatih model tetap butuh tanda."
+   },
+   {
+    "s": 5.91,
+    "e": 10.88,
+    "t": "Bagaimana kalau tandanya sedikit, atau gambarnya dari tempat yang berbeda?"
+   },
+   {
+    "s": 10.88,
+    "e": 13.64,
+    "t": "Itu soal strategi pelatihan."
+   }
+  ],
+  "text": "Model besar ini bisa dipakai tanpa dilatih ulang, tetapi melatih model tetap butuh tanda. Bagaimana kalau tandanya sedikit, atau gambarnya dari tempat yang berbeda? Itu soal strategi pelatihan."
+ }
+}

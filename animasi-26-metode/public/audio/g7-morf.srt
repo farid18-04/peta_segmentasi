@@ -1,0 +1,28 @@
+1
+00:00:00,100 --> 00:00:06,061
+Morfologi matematis memeriksa bentuk memakai sebuah cetakan kecil yang disebut elemen penstruktur.
+
+2
+00:00:06,011 --> 00:00:08,840
+Cetakan digeser ke seluruh mask.
+
+3
+00:00:08,840 --> 00:00:12,340
+Erosi mengikis tepi sehingga bintik kecil hilang.
+
+4
+00:00:12,340 --> 00:00:15,880
+Dilasi menggemukkan sehingga lubang kecil tertutup.
+
+5
+00:00:15,880 --> 00:00:19,485
+Gabungan keduanya membersihkan mask yang berantakan.
+
+6
+00:00:19,485 --> 00:00:25,789
+Ini jarang menjadi hasil akhir, tetapi sering dipakai untuk merapikan sebelum atau sesudah metode lain.
+
+7
+00:00:25,789 --> 00:00:29,788
+Cetakan yang terlalu besar bisa menghapus bagian yang penting.
+

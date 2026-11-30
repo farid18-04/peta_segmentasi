@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' data:; base-uri 'none'; form-action 'none'">
+<title>Peta Taksonomi Segmentasi Citra</title>
+<link rel="stylesheet" href="styles.css">
+<script src="data.js" defer></script>
+<script src="app.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Lewati ke isi utama</a>
+<header class="top">
+  <div>
+    <p class="eyebrow">Orientasi S3 • draf untuk diskusi promotor &amp; kopromotor</p>
+    <h1>Peta Taksonomi Segmentasi Citra</h1>
+    <p class="lead">Dari sejarah, cara kerja, kelebihan dan kelemahan, sampai peluang riset. Pilih sebuah simpul untuk membaca penjelasannya.</p>
+  </div>
+  <div class="status" role="note">
+    <strong>Status:</strong> <span class="tag">[Usulan]</span> / <span class="tag">[Interpretasi]</span>. Bukan hasil SLR, bukan taksonomi final.
+    Metadata sumber dicocokkan ke Crossref/arXiv pada <span id="akses"></span>; <em>isi</em> paper belum dibaca kecuali tertulis.
+  </div>
+</header>
+
+<nav aria-label="Tampilan">
+  <div id="tabs" role="tablist"></div>
+  <div class="tools">
+    <label class="sr" for="q">Cari metode</label>
+    <input id="q" type="search" placeholder="Cari: U-Net, Otsu, SAM, domain…" autocomplete="off">
+    <button type="button" id="open-all">Buka semua</button>
+    <button type="button" id="close-all">Tutup</button>
+    <a href="../atlas/index.html" style="text-decoration:none;padding:7px 12px;border-radius:8px;border:1px solid var(--accent);color:var(--accent);font-weight:600;background:var(--surface)">Buka Atlas Visual →</a>
+  </div>
+  <div id="qres" aria-live="polite" class="qres"></div>
+</nav>
+
+<main id="main" class="layout">
+  <section id="stage" class="stage" aria-label="Visualisasi"></section>
+  <aside id="detail" class="detail" aria-label="Rincian simpul" tabindex="-1"></aside>
+</main>
+
+<footer>
+  <p>Label: <strong>[Fakta bersumber]</strong> hanya untuk hal yang tertulis di sumber yang diperiksa. Penjelasan cara kerja, analogi, dan peluang adalah <strong>[Interpretasi]/[Dugaan]</strong> penyusun, bukan keputusan riset. Tidak ada klaim kelengkapan atau novelty.</p>
+</footer>
+</body>
+</html>

@@ -1,0 +1,28 @@
+1
+00:00:00,100 --> 00:00:03,021
+Bayangkan gambar sebagai jaring.
+
+2
+00:00:02,971 --> 00:00:07,789
+Setiap titik adalah simpul, dan titik bertetangga dihubungkan benang.
+
+3
+00:00:07,789 --> 00:00:11,551
+Makin mirip dua titik, makin tebal benangnya.
+
+4
+00:00:11,551 --> 00:00:17,564
+Segmentasi berarti memotong benang yang paling tipis sehingga jaringnya terbelah menjadi bagian-bagian.
+
+5
+00:00:17,564 --> 00:00:26,421
+Pada versi interaktif, kita menandai sedikit titik sebagai objek dan sedikit sebagai latar, lalu komputer memilih potongan dengan biaya paling kecil.
+
+6
+00:00:26,421 --> 00:00:29,879
+Batasnya jadi mengikuti perubahan di gambar.
+
+7
+00:00:29,879 --> 00:00:35,105
+Tetapi pada gambar besar, jaringnya sangat besar sehingga bisa berat dihitung.
+

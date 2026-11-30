@@ -1,0 +1,20 @@
+1
+00:00:00,100 --> 00:00:07,878
+Kadang tanda yang kita punya hanya kasar: sekadar daftar isi gambar, beberapa titik, coretan, atau kotak.
+
+2
+00:00:07,828 --> 00:00:10,288
+Itu disebut label lemah.
+
+3
+00:00:10,288 --> 00:00:14,775
+Model belajar menyimpulkan batas objek dari petunjuk yang kasar itu.
+
+4
+00:00:14,775 --> 00:00:23,407
+Salah satu caranya memakai peta aktivasi kelas, yang menunjukkan bagian gambar yang paling menentukan jawaban, lalu dipakai sebagai benih mask.
+
+5
+00:00:23,407 --> 00:00:29,289
+Peta itu biasanya hanya menandai bagian kecil yang paling khas, jadi masih perlu disempurnakan.
+

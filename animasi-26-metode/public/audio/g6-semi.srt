@@ -1,0 +1,20 @@
+1
+00:00:00,100 --> 00:00:03,653
+Menandai gambar satu per satu sangat melelahkan.
+
+2
+00:00:03,603 --> 00:00:11,473
+Pada cara semi-supervised, kita hanya menandai sebagian kecil gambar, lalu memanfaatkan banyak gambar lain yang tidak bertanda.
+
+3
+00:00:11,473 --> 00:00:20,026
+Idenya, model harus memberi jawaban yang konsisten untuk gambar yang sama walau diubah sedikit, misalnya dibuat lebih buram atau lebih gelap.
+
+4
+00:00:20,026 --> 00:00:24,564
+Konsistensi itu menjadi pelajaran tambahan dari gambar tanpa tanda.
+
+5
+00:00:24,564 --> 00:00:28,709
+Ini bukan jenis model baru, melainkan cara melatih.
+

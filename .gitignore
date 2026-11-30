@@ -1,0 +1,37 @@
+# Rahasia dan data sensitif
+.env
+.env.*
+*.key
+*.pem
+secrets/
+
+# Bahan sumber berlisensi (AGENTS.md)
+artikel/
+*.pdf
+*.docx
+*.xlsx
+
+# Dependencies dan output video berukuran besar
+node_modules/
+video/
+animasi-26-metode/out/
+*.mp4
+*.mov
+*.mkv
+*.avi
+
+# Arsip zip dan duplikat draf lama di root
+*.zip
+peta-segmentasi-metodologi/
+peta-segmentasi-metodologi (1)/
+peta-segmentasi-website/
+index (1).html
+index (2).html
+script (1).js
+styles (1).css
+
+# Vercel dan file sistem lokal
+.vercel/
+.DS_Store
+Thumbs.db
+desktop.ini

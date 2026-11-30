@@ -1,0 +1,8 @@
+1
+00:00:00,100 --> 00:00:04,232
+Keenamnya sama-sama belajar ciri sendiri dari banyak contoh.
+
+2
+00:00:04,182 --> 00:00:09,485
+Berikutnya, model besar yang sudah dilatih sangat luas dan bisa diberi petunjuk.
+
