@@ -39,6 +39,12 @@
     width: 100%;
     height: auto;
   }
+  .cv-stage iframe {
+    display: block;
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    border: 0;
+  }
   .sub-box {
     margin-top: 12px;
     padding: 12px 16px;
@@ -134,7 +140,7 @@
     <a href="../index.html">← Atlas Utama</a>
     <a href="index.html">Galeri 26 Metode</a>
     <a href="#animasi">1. Pemutar Animasi Interaktif</a>
-    <a href="#berkas-mp4">2. Video MP4</a>
+    <a href="#berkas-mp4">2. Video YouTube</a>
   </nav>
   <button type="button" id="theme" class="icon" aria-label="Ganti tema terang atau gelap"><span aria-hidden="true">◐</span></button>
 </header>
@@ -143,7 +149,7 @@
   <section class="hero-head">
     <p class="eyebrow">Video Penjelasan 90–120 Detik · [Usulan] / [Interpretasi]</p>
     <h1>Memahami Segmentasi Citra dalam Dua Menit</h1>
-    <p class="lead">Tersedia dalam dua bentuk: (1) pemutar kanvas interaktif per segmen dengan teks narasi dan suara pembaca browser, serta (2) berkas video <code>video-penjelasan-segmentasi.mp4</code> yang dapat diputar atau diunduh langsung.</p>
+    <p class="lead">Tersedia dalam dua bentuk: (1) pemutar kanvas interaktif per segmen dengan teks narasi dan suara pembaca browser, serta (2) video lengkap melalui YouTube.</p>
   </section>
 
   <section id="animasi" class="vplayer-box" aria-label="Pemutar animasi interaktif">
@@ -167,19 +173,21 @@
     </div>
   </section>
 
-  <section id="berkas-mp4" class="mp4-section" aria-label="Pemutar berkas video MP4">
+  <section id="berkas-mp4" class="mp4-section" aria-label="Pemutar video YouTube">
     <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px;margin-bottom:12px">
       <div>
-        <h2 style="font-size:1.25rem;margin:0">Berkas Video MP4 Remotion (1280×720, 142 detik, 30 fps, suara Indonesia id-ID)</h2>
-        <p style="margin:4px 0 0;color:var(--ink2);font-size:0.88rem">Dapat diputar langsung di bawah ini atau dibuka dari folder <code>peta segmentasi/video/out/atlas.mp4</code>.</p>
+        <h2 style="font-size:1.25rem;margin:0">Video Penjelasan Lengkap (YouTube · 1280×720, suara Indonesia id-ID)</h2>
+        <p style="margin:4px 0 0;color:var(--ink2);font-size:0.88rem">Diputar langsung melalui YouTube agar ringan diakses dari web Vercel.</p>
       </div>
-      <a class="vid-link" href="../../video/out/atlas.mp4" download="atlas-segmentasi.mp4" style="padding:8px 16px;border-radius:999px;border:1px solid var(--brand);text-decoration:none;font-weight:700;color:var(--ink)">⬇ Unduh MP4 (atlas.mp4)</a>
+      <a class="vid-link" href="https://youtu.be/oyDvj_3El94" target="_blank" rel="noopener noreferrer" style="padding:8px 16px;border-radius:999px;border:1px solid var(--brand);text-decoration:none;font-weight:700;color:var(--ink)">▶ Buka di YouTube</a>
     </div>
     <div class="cv-stage">
-      <video id="mp4-player" controls preload="metadata" width="960" height="540">
-        <source src="../../video/out/atlas.mp4" type="video/mp4">
-        Browser Anda tidak mendukung elemen video HTML5.
-      </video>
+      <iframe
+        src="https://www.youtube-nocookie.com/embed/oyDvj_3El94"
+        title="Video Penjelasan: Memahami Segmentasi Citra dalam Dua Menit"
+        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+        allowfullscreen
+        loading="lazy"></iframe>
     </div>
   </section>
 </main>
