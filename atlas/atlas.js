@@ -523,8 +523,8 @@
     var form = $('#frontier-form'); if (!form || form.dataset.bound) return;
     form.dataset.bound = '1';
     var nSel = $('#fr-nodes'), cSel = $('#fr-cols');
-    Object.keys(BY_ID).forEach(function (id) {
-      var n = BY_ID[id]; if (n.p && n.p !== 'root') nSel.appendChild(h('option', { value: id, text: n.l + ' (' + id + ')' }));
+    Object.keys(byId).forEach(function (id) {
+      var n = byId[id]; if (n.p && n.p !== 'root') nSel.appendChild(h('option', { value: id, text: n.l + ' (' + id + ')' }));
     });
     D.COLS.forEach(function (c) { cSel.appendChild(h('option', { value: c.id, text: c.n })); });
     form.addEventListener('submit', function (ev) {
