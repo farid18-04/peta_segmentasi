@@ -551,6 +551,7 @@
   /* ---------- sumber ---------- */
   var sf = 'all', sq = '';
   function buildSrc() {
+    if (!$('#srcs')) return;
     var f = clear($('#sf')), labels = [['all', 'Semua'], ['v', 'Metadata cocok'], ['r', 'Register repo'], ['u', 'Belum diverifikasi']];
     labels.forEach(function (x) { var b = h('button', { type: 'button', 'aria-pressed': x[0] === sf ? 'true' : 'false', text: x[1] }); b.addEventListener('click', function () { sf = x[0]; Array.prototype.forEach.call(f.children, function (c) { c.setAttribute('aria-pressed', c === b ? 'true' : 'false'); }); listSrc(); }); f.appendChild(b); });
     $('#sq').addEventListener('input', function (e) { sq = e.target.value.trim().toLowerCase(); listSrc(); });
