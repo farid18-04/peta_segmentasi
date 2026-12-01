@@ -483,6 +483,69 @@
       var dl = h('dl', {}, [h('dt', { text: 'Dasar' }), h('dd', { text: x.dasar }), h('dt', { text: 'Mungkin disanggah oleh' }), h('dd', { text: x.sanggah }), h('dt', { text: 'Kedalaman baca' }), h('dd', { text: x.baca }), h('dt', { text: 'Uji berikutnya' }), h('dd', { text: x.uji })]);
       hy.appendChild(h('article', { 'class': 'hyp reveal' }, [h('span', { 'class': 'id', text: x.id }), h('h3', { text: x.t }), h('span', { 'class': 'tag', text: '[Dugaan]' }), h('p', { text: x.klaim }), h('details', {}, [h('summary', { text: 'Lima kolom pemeriksaan' }), dl]), h('div', { 'class': 'chips' }, x.nodes.map(function (id) { return chipBtn(id); }))]));
     });
+    buildFrontier();
+  }
+
+  var FR_KEY = 'atlas_frontier_v1';
+  function getLocalFrontier() {
+    try { return JSON.parse(localStorage.getItem(FR_KEY) || '[]'); } catch (e) { return []; }
+  }
+  function setLocalFrontier(list) {
+    try { localStorage.setItem(FR_KEY, JSON.stringify(list)); } catch (e) {}
+  }
+  function renderFrontierCards() {
+    var box = clear($('#frontier')); if (!box) return;
+    var colMap = {}; D.COLS.forEach(function (c) { colMap[c.id] = c.n; });
+    var all = (D.FRONTIER || []).concat(getLocalFrontier());
+    all.forEach(function (item) {
+      var tags = (item.cols || []).map(function (cid) { return colMap[cid] || cid; }).concat(item.hyps || []);
+      var card = h('article', { 'class': 'hyp' }, [
+        h('span', { 'class': 'id', text: item.status + (item.local ? ' · Lokal' : '') }),
+        h('h3', { text: item.judul }),
+        h('p', { text: item.ringkas }),
+        h('p', {}, [h('strong', { text: 'Peluang: ' }), item.peluang]),
+        tags.length ? h('p', { 'class': 'muted', text: 'Sumbu & hipotesis: ' + tags.join(' · ') }) : null,
+        item.nodes && item.nodes.length ? h('div', { 'class': 'chips' }, item.nodes.map(function (id) { return chipBtn(id); })) : null
+      ]);
+      if (item.local) {
+        var del = h('button', { type: 'button', 'class': 'btn small', text: 'Hapus catatan lokal' });
+        del.addEventListener('click', function () {
+          setLocalFrontier(getLocalFrontier().filter(function (x) { return x.id !== item.id; }));
+          renderFrontierCards();
+        });
+        card.appendChild(del);
+      }
+      box.appendChild(card);
+    });
+  }
+  function buildFrontier() {
+    renderFrontierCards();
+    var form = $('#frontier-form'); if (!form || form.dataset.bound) return;
+    form.dataset.bound = '1';
+    var nSel = $('#fr-nodes'), cSel = $('#fr-cols');
+    Object.keys(BY_ID).forEach(function (id) {
+      var n = BY_ID[id]; if (n.p && n.p !== 'root') nSel.appendChild(h('option', { value: id, text: n.l + ' (' + id + ')' }));
+    });
+    D.COLS.forEach(function (c) { cSel.appendChild(h('option', { value: c.id, text: c.n })); });
+    form.addEventListener('submit', function (ev) {
+      ev.preventDefault();
+      var judul = $('#fr-judul').value.trim(), ringkas = $('#fr-ringkas').value.trim(), peluang = $('#fr-peluang').value.trim();
+      if (!judul || !ringkas || !peluang) return;
+      var nodes = Array.prototype.slice.call(nSel.selectedOptions).map(function (o) { return o.value; });
+      var cols = Array.prototype.slice.call(cSel.selectedOptions).map(function (o) { return o.value; });
+      var list = getLocalFrontier();
+      list.push({ id: 'fr-' + Date.now(), judul: judul, status: $('#fr-status').value, ringkas: ringkas, peluang: peluang, nodes: nodes, cols: cols, local: true });
+      setLocalFrontier(list);
+      form.reset();
+      renderFrontierCards();
+      $('#fr-msg').textContent = 'Tersimpan di browser. Gunakan Ekspor JSON untuk menyalin ke data.js.';
+    });
+    $('#fr-export').addEventListener('click', function () {
+      var data = JSON.stringify(getLocalFrontier(), null, 2);
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(data).then(function () { $('#fr-msg').textContent = 'JSON catatan lokal disalin ke clipboard.'; }, function () { $('#fr-msg').textContent = data; });
+      } else { $('#fr-msg').textContent = data; }
+    });
   }
 
   /* ---------- sumber ---------- */

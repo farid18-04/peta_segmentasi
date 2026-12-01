@@ -126,6 +126,26 @@
     <div class="mx-wrap reveal"><table class="mx" id="mx"></table></div>
     <div class="hyps" id="hyps"></div>
     <div class="imp reveal" id="imp"></div>
+    <div class="corr reveal" id="frontier-box">
+      <h3>Ruang baru &amp; sinyal adaptif (Frontier)</h3>
+      <p>Wadah adaptif untuk temuan terkini, pola hibrida, atau sumbu evaluasi baru yang belum mapan sebagai keluarga penuh. Klik chip keluarga untuk membuka rinciannya.</p>
+      <div class="hyps" id="frontier"></div>
+      <details class="list" id="frontier-add-wrap"><summary>+ Catat ruang atau temuan baru (tersimpan lokal &amp; ekspor JSON)</summary>
+        <form id="frontier-form" class="fr-form">
+          <label>Judul ruang / temuan<input id="fr-judul" type="text" required placeholder="Mis. Gaussian Splatting untuk segmentasi 3D"></label>
+          <label>Jenis ruang<select id="fr-status"><option value="Ruang Baru">Ruang Baru</option><option value="Pola Hibrida">Pola Hibrida</option><option value="Kandidat Keluarga">Kandidat Keluarga</option><option value="Sumbu Evaluasi Baru">Sumbu Evaluasi Baru</option></select></label>
+          <label class="full">Ringkasan temuan<textarea id="fr-ringkas" rows="2" required placeholder="Apa yang baru dan bagaimana cara kerjanya?"></textarea></label>
+          <label class="full">Peluang pengembangan<textarea id="fr-peluang" rows="2" required placeholder="Celah riset, mekanisme perbaikan, atau uji yang dapat dilakukan"></textarea></label>
+          <label>Tautkan ke keluarga (pilih satu atau lebih)<select id="fr-nodes" multiple size="4"></select></label>
+          <label>Sumbu tantangan<select id="fr-cols" multiple size="4"></select></label>
+          <div class="fr-actions full">
+            <button type="submit" class="btn small">Simpan ke peta lokal</button>
+            <button type="button" class="btn small" id="fr-export">Salin JSON untuk data.js</button>
+            <span class="muted" id="fr-msg" aria-live="polite"></span>
+          </div>
+        </form>
+      </details>
+    </div>
   </section>
 
   <section id="sumber" class="block">

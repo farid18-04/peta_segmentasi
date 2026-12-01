@@ -203,7 +203,7 @@
     trf: { cap: 'Citra dipotong menjadi patch, lalu self-attention menghubungkan semua patch.', st: ['Citra', 'Potong menjadi patch', 'Embedding + posisi', 'Self-attention × N', 'Kepala segmentasi', 'Peta kelas'] },
     hyb: { cap: 'CNN menangkap detail lokal, Transformer menangkap konteks global; digabung lewat decoder.', st: ['Citra', 'Encoder CNN (detail lokal)', 'Transformer (konteks global)', 'Decoder + skip', 'Peta kelas'], skip: [1, 3] },
     mam: { cap: 'Blok state-space (Mamba) memproses urutan patch sebagai alternatif atensi.', st: ['Citra', 'Patch menjadi urutan', 'Blok state-space (Mamba)', 'Decoder', 'Peta kelas'] },
-    inst: { cap: 'Memisahkan objek yang sekelas; panoptic menambahkan "stuff" (jalan, langit).', st: ['Citra', 'Cari objek (kotak / query)', 'Mask per objek', 'ID instans berbeda', 'Panoptic: gabung dengan stuff'] },
+    inst: { cap: 'Memisahkan objek sekelas (dua-tahap Mask R-CNN, satu-tahap real-time YOLACT/YOLO-seg, atau query Mask2Former); panoptic menambah "stuff".', st: ['Citra', 'Cari objek / prototype', 'Mask per objek', 'ID instans berbeda', 'Panoptic: gabung dengan stuff'] },
     sam: { cap: 'Encoder besar dijalankan sekali; prompt (titik/kotak) diproses decoder ringan menjadi mask.', st: ['Citra', 'Image encoder (besar, sekali)', 'Prompt: titik / kotak', 'Mask decoder ringan', 'Mask kandidat'] },
     samv: { cap: 'Varian SAM mengubah satu aspek: kualitas batas, kecepatan, atau domain khusus.', st: ['SAM dasar', 'Ubah: batas / efisiensi / domain', 'Contoh: HQ-SAM, FastSAM, MobileSAM, MedSAM'] },
     sam2: { cap: 'Menambahkan memori antar-bingkai agar mask konsisten pada video.', st: ['Bingkai video', 'Encoder bingkai', 'Memori bingkai sebelumnya', 'Prompt + memori', 'Mask per bingkai'] },
