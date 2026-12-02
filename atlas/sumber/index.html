@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Daftar Sumber &amp; Koreksi · Atlas Segmentasi</title>
+<meta name="description" content="Daftar lengkap rujukan dan status verifikasi metadata untuk Atlas Segmentasi Citra.">
+<link rel="stylesheet" href="../atlas.css">
+<script src="../../taksonomi-segmentasi/data.js" defer></script>
+<script src="sumber.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Lewati ke isi utama</a>
+
+<header class="nav">
+  <a class="brand" href="../index.html" aria-label="Kembali ke Atlas"><span class="logo" aria-hidden="true"></span>← Atlas Segmentasi</a>
+  <nav aria-label="Halaman">
+    <a href="#daftar">Daftar Sumber</a>
+    <a href="#koreksi">Koreksi Peta Lama</a>
+    <a href="../metode/index.html">26 Metode</a>
+    <a href="../slr/index.html">Tabel SLR</a>
+    <a href="../tanya/index.html">Tanya Atlas</a>
+  </nav>
+  <button type="button" id="theme" class="icon" aria-label="Ganti tema terang atau gelap"><span aria-hidden="true">◐</span></button>
+</header>
+
+<main id="main" style="max-width:1180px;margin:28px auto 0;padding:0 16px">
+  <section id="daftar" class="block" style="margin-top:0">
+    <div class="head">
+      <p class="eyebrow">Rujukan &amp; Verifikasi</p>
+      <h1>Seberapa kuat tiap rujukan?</h1>
+      <p>"Metadata cocok" = judul, tahun, dan penulis pertama cocok di Crossref/arXiv; bukan berarti isi artikel dibaca penuh.</p>
+    </div>
+    <div class="src-tools">
+      <label class="sr" for="sq">Cari sumber</label>
+      <input id="sq" type="search" placeholder="Cari kode, judul, atau penulis…" autocomplete="off" style="font:inherit;padding:10px 14px;border:1px solid var(--line);border-radius:14px;background:var(--surface);color:var(--ink)">
+      <div id="sf" class="chips" role="group" aria-label="Saring status verifikasi"></div>
+    </div>
+    <ul class="srcs" id="srcs"></ul>
+  </section>
+
+  <section id="koreksi" class="block">
+    <div class="corr">
+      <h3>Koreksi terhadap peta lama &amp; catatan pembaruan</h3>
+      <ul id="corr"></ul>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <p>Sumber tunggal data: <code>taksonomi-segmentasi/data.js</code>. Status verifikasi diperbarui pada <span id="akses-tgl">2026-12-01</span>.</p>
+</footer>
+</body>
+</html>

@@ -1,0 +1,192 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Peta Masalah Segmentasi 2D · Atlas Segmentasi</title>
+<meta name="description" content="2D Segmentation Problem Atlas: taksonomi masalah, anatomi penyebab, relasi lintas kelompok, laboratorium kegagalan, dan mode eksplorasi riset berbasis bukti.">
+<link rel="stylesheet" href="../atlas.css">
+<link rel="stylesheet" href="masalah.css">
+<script src="../../taksonomi-segmentasi/data.js" defer></script>
+<script src="data-masalah.js" defer></script>
+<script src="lab-masalah.js" defer></script>
+<script src="masalah.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Lewati ke isi utama</a>
+
+<header class="nav">
+  <a class="brand" href="../index.html" aria-label="Kembali ke Atlas Segmentasi"><span class="logo" aria-hidden="true"></span>← Atlas Segmentasi</a>
+  <nav aria-label="Halaman">
+    <a href="#konstelasi">Konstelasi</a>
+    <a href="#anatomi">Anatomi &amp; Evolusi</a>
+    <a href="#lab-kegagalan">Lab Kegagalan</a>
+    <a href="#explorer">Research Explorer</a>
+    <a href="#metodologi">Desain &amp; Bukti</a>
+    <a href="../metode/index.html">26 Metode</a>
+    <a href="../slr/index.html">Tabel SLR</a>
+    <a href="../sumber/index.html">Sumber</a>
+    <a href="../tanya/index.html">Tanya Atlas</a>
+  </nav>
+  <button type="button" id="theme" class="icon" aria-label="Ganti tema terang atau gelap"><span aria-hidden="true">◐</span></button>
+</header>
+
+<main id="main" class="pm-main">
+  <section class="pm-hero">
+    <p class="eyebrow">2D Segmentation Problem Atlas · Instrumen Riset Doktoral</p>
+    <h1>Peta Masalah Segmentasi Citra 2D</h1>
+    <p class="lead">Eksplorasi terstruktur atas persoalan fundamental teknik segmentasi 2D: kondisi pemicu, penyebab dan mekanisme kegagalan, manifestasi visual, keluarga pendekatan penyelesaian, metrik evaluasi, status bukti literatur, serta pertanyaan ilmiah terbuka.</p>
+    <div class="pm-stats" id="pm-stats"></div>
+  </section>
+
+  <!-- 1. VISUALISASI UTAMA: PROBLEM CONSTELLATION + ORTHOGONAL + RELATIONSHIP MAP + LIST -->
+  <section id="konstelasi" class="pm-card" aria-label="Visualisasi Peta Masalah">
+    <div class="pm-toolbar">
+      <div class="pm-tabs" id="pm-view-tabs" role="tablist" aria-label="Mode tampilan peta">
+        <button type="button" role="tab" data-view="radial" aria-selected="true">1. Konstelasi Radial</button>
+        <button type="button" role="tab" data-view="ortho" aria-selected="false">2. Pohon Ortogonal</button>
+        <button type="button" role="tab" data-view="rel" aria-selected="false">3. Peta Relasi Lintas Kelompok</button>
+        <button type="button" role="tab" data-view="list" aria-selected="false">4. Daftar (Mobile / Ringkas)</button>
+      </div>
+      <div class="pm-ctrl" id="pm-zoom-ctrl">
+        <button type="button" id="btn-zi" title="Perbesar">＋</button>
+        <button type="button" id="btn-zo" title="Perkecil">－</button>
+        <button type="button" id="btn-zr" title="Reset tampilan">Reset</button>
+        <button type="button" id="btn-exp" title="Buka semua kelompok">Buka cabang</button>
+        <button type="button" id="btn-col" title="Tutup ke 12 kelompok">Tutup cabang</button>
+        <button type="button" id="btn-fs" title="Layar penuh">Layar penuh</button>
+      </div>
+    </div>
+
+    <div class="pm-search-bar">
+      <label class="sr" for="pm-q">Cari masalah segmentasi</label>
+      <input id="pm-q" type="search" placeholder="Cari masalah: boundary, small object, calibration, domain shift, prompt…" autocomplete="off">
+      <select id="pm-fstat" aria-label="Saring status bukti">
+        <option value="all">Semua status bukti</option>
+        <option value="Terverifikasi">Terverifikasi (≥2 sumber)</option>
+        <option value="Kandidat">Kandidat (bukti terbatas)</option>
+      </select>
+      <select id="pm-frel" aria-label="Saring jenis relasi" hidden>
+        <option value="all">Semua jenis relasi</option>
+        <option value="causes">causes</option>
+        <option value="may-contribute-to">may-contribute-to</option>
+        <option value="exacerbates">exacerbates</option>
+        <option value="associated-with">associated-with</option>
+        <option value="evaluated-by">evaluated-by</option>
+      </select>
+      <select id="pm-fev" aria-label="Saring bukti relasi" hidden>
+        <option value="all">Empiris &amp; Hipotesis</option>
+        <option value="Empirically supported">Hanya Empirically supported</option>
+        <option value="Hypothesis">Hanya Hypothesis</option>
+      </select>
+    </div>
+
+    <div class="pm-crumb" id="pm-crumb" aria-label="Breadcrumb navigasi"></div>
+    <div class="pm-stage" id="pm-stage"></div>
+    <div class="pm-legend">
+      <span><span class="pm-leg-line"></span>Relasi didukung bukti empiris</span>
+      <span><span class="pm-leg-line dash"></span>Relasi hipotesis / dugaan</span>
+      <span>Ukuran simpul <strong>seragam</strong> (tidak mengodekan peringkat kepentingan).</span>
+      <span>Klik kelompok untuk membuka cabang; klik masalah untuk melihat detail lengkap &amp; anatomi.</span>
+    </div>
+  </section>
+
+  <!-- 2. ANATOMI MASALAH & EVOLUSI PENELITIAN -->
+  <section id="anatomi" class="pm-card" aria-label="Anatomi penyebab dan evolusi masalah">
+    <div class="pm-toolbar">
+      <div>
+        <p class="eyebrow" style="margin:0">Visualisasi 2 &amp; 4 · Problem Anatomy &amp; Evolution</p>
+        <h2 style="margin:4px 0 0" id="anat-title">Anatomi Penyebab &amp; Perkembangan Penelitian</h2>
+      </div>
+      <div class="pm-ctrl">
+        <label class="sr" for="anat-sel">Pilih masalah untuk anatomi</label>
+        <select id="anat-sel" style="font:inherit;font-size:.86rem;padding:7px 10px;border:1px solid var(--line);border-radius:10px;background:var(--bg);color:var(--ink)"></select>
+        <button type="button" id="anat-open-dr">Buka Panel Detail (19 Aspek) →</button>
+      </div>
+    </div>
+    <div class="pm-split">
+      <div>
+        <p class="muted" style="font-size:.84rem;margin:0 0 8px">Diagram alir penyebab (fishbone / terarah): <strong>Kondisi Pemicu → Penyebab &amp; Mekanisme → Masalah → Manifestasi → Dampak</strong>. Garis padat = bukti empiris; garis putus-putus = hipotesis.</p>
+        <svg id="anat-svg" class="pm-anat-svg" viewBox="0 0 760 290" role="img" aria-label="Diagram anatomi penyebab masalah"></svg>
+      </div>
+      <div>
+        <h3 style="font-size:1rem;margin:0 0 8px">Evolusi Penelitian Kronologis</h3>
+        <p class="muted" style="font-size:.82rem;margin:0 0 10px">Berdasarkan sumber yang ditemukan (bukan klaim pengusul pertama secara historis absolut).</p>
+        <ol class="pm-evo" id="evo-list"></ol>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3. LABORATORIUM ILUSTRASI KEGAGALAN -->
+  <section id="lab-kegagalan" class="pm-card" aria-label="Laboratorium ilustrasi kegagalan segmentasi">
+    <div class="pm-toolbar">
+      <div>
+        <p class="eyebrow" style="margin:0">Laboratorium Ilustrasi Kegagalan</p>
+        <h2 style="margin:4px 0 0">Demonstrasi Interaktif Mekanisme Kegagalan</h2>
+      </div>
+      <div class="pm-tabs" id="lab-tabs" role="tablist" aria-label="Mode simulasi kegagalan"></div>
+    </div>
+    <div style="display:flex;flex-wrap:wrap;gap:14px;align-items:center;margin-top:6px">
+      <label for="lab-slider" style="font-size:.88rem;font-weight:600"><span id="lab-sl-lbl">Parameter</span>: <b id="lab-sl-val"></b></label>
+      <input type="range" id="lab-slider" style="flex:1 1 220px;max-width:340px">
+      <button type="button" class="btn small" id="lab-link-prob">Lihat detail masalah terkait →</button>
+    </div>
+    <p id="lab-note" class="muted" style="font-size:.86rem;margin:8px 0 0"></p>
+    <div id="lab-warn" class="pm-warn-banner" hidden><strong>Catatan:</strong> Ilustrasi konseptual, bukan hasil inferensi model.</div>
+    <div class="pm-lab-grid">
+      <div class="pm-lab-cell"><canvas id="cv-inp" width="160" height="100"></canvas><span id="lbl-inp">Input</span></div>
+      <div class="pm-lab-cell"><canvas id="cv-gt" width="160" height="100"></canvas><span id="lbl-gt">Ground Truth</span></div>
+      <div class="pm-lab-cell"><canvas id="cv-pred" width="160" height="100"></canvas><span id="lbl-pred">Prediksi</span></div>
+      <div class="pm-lab-cell"><canvas id="cv-err" width="160" height="100"></canvas><span id="lbl-err">Error Map</span></div>
+    </div>
+    <div class="pm-metrics-bar" id="lab-metrics"></div>
+    <p class="muted" style="font-size:.78rem;margin:8px 0 0">Legenda Error Map: <span style="color:#2ea070;font-weight:700">Hijau = TP</span> · <span style="color:#e64848;font-weight:700">Merah = False Positive</span> · <span style="color:#4084f0;font-weight:700">Biru = False Negative</span> · <span style="color:#b45309;font-weight:700">Kuning = Kesalahan Batas</span>.</p>
+  </section>
+
+  <!-- 4. RESEARCH EXPLORER -->
+  <section id="explorer" class="pm-card" aria-label="Mode eksplorasi penelitian">
+    <p class="eyebrow" style="margin:0">Mode Eksplorasi Penelitian · Research Explorer</p>
+    <h2 style="margin:4px 0 6px">Bandingkan Masalah, Mekanisme, Bukti &amp; Rancangan Eksperimen</h2>
+    <p class="muted" style="font-size:.86rem;margin:0 0 12px">Pilih 1 hingga 3 masalah untuk membandingkan mekanisme kegagalan, algoritma terkait di Atlas utama, kekuatan bukti, kandidat pertanyaan riset, serta <strong>risiko novelty semu</strong>. Modul ini tidak memberi peringkat potensi disertasi berdasarkan jumlah artikel atau popularitas topik.</p>
+    <div class="pm-exp-sel">
+      <select id="exp-s1" aria-label="Masalah pembanding 1"></select>
+      <select id="exp-s2" aria-label="Masalah pembanding 2"></select>
+      <select id="exp-s3" aria-label="Masalah pembanding 3"></select>
+    </div>
+    <div class="pm-exp-grid" id="exp-grid"></div>
+    <div id="exp-oq" style="margin-top:14px"></div>
+  </section>
+
+  <!-- 5. METODOLOGI DESAIN & STANDAR BUKTI -->
+  <section id="metodologi" class="pm-card" aria-label="Evaluasi desain visualisasi dan standar bukti">
+    <p class="eyebrow" style="margin:0">Dasar Desain Visualisasi &amp; Standar Bukti</p>
+    <h2 style="margin:4px 0 10px">Mengapa Radial + Ortogonal + Graf Relasi?</h2>
+    <div class="pm-exp-grid" id="viz-eval-grid"></div>
+    <p class="muted" style="font-size:.82rem;margin:12px 0 0">Rujukan desain visualisasi: Burch dkk. (IEEE TVCG 2011, DOI 10.1109/TVCG.2011.193), Wang dkk. (Proteomics 2015, DOI 10.1002/pmic.201400377), dan Nguyen dkk. (JVLC 2018, DOI 10.1016/j.jvlc.2018.06.001). Seluruh klaim memisahkan jenis sumber, kedalaman pemeriksaan, dan status klaim.</p>
+  </section>
+</main>
+
+<footer class="foot">
+  <p>Peta Masalah Segmentasi 2D · Terintegrasi dengan <a href="../index.html">Atlas Segmentasi Citra</a> (sumber metode: <code>taksonomi-segmentasi/data.js</code>; sumber masalah: <code>atlas/masalah/data-masalah.js</code>). Tanpa klaim novelty otomatis.</p>
+</footer>
+
+<div class="scrim" id="scrim" hidden></div>
+<aside class="drawer" id="drawer" role="dialog" aria-modal="true" aria-labelledby="dr-title" hidden tabindex="-1">
+  <div class="dr-head">
+    <div>
+      <span class="gtag" id="dr-tag"></span>
+      <h2 id="dr-title"></h2>
+      <p class="muted" id="dr-sub"></p>
+    </div>
+    <button type="button" class="icon" id="dr-close" aria-label="Tutup panel detail">✕</button>
+  </div>
+  <div class="pm-depth" id="dr-depth" role="tablist" aria-label="Tingkat kedalaman bacaan">
+    <button type="button" role="tab" data-depth="dasar" aria-selected="true">Dasar</button>
+    <button type="button" role="tab" data-depth="teknis" aria-selected="false">Teknis</button>
+    <button type="button" role="tab" data-depth="riset" aria-selected="false">Riset</button>
+    <button type="button" role="tab" data-depth="bukti" aria-selected="false">Bukti &amp; Sumber</button>
+  </div>
+  <div class="dr-body" id="dr-body"></div>
+</aside>
+</body>
+</html>

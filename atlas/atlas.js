@@ -1,4 +1,4 @@
-/* Atlas Segmentasi — antarmuka. Semua teks dipasang lewat textContent. Data: ../taksonomi-segmentasi/data.js */
+hhhhhhhhhb\/* Atlas Segmentasi — antarmuka. Semua teks dipasang lewat textContent. Data: ../taksonomi-segmentasi/data.js */
 (function () {
   'use strict';
   document.documentElement.classList.add('js');
@@ -24,11 +24,11 @@
   /* ---------- tema ---------- */
   (function () {
     var b = $('#theme'), root = document.documentElement;
-    try { var t = localStorage.getItem('atlas-theme'); if (t) root.setAttribute('data-theme', t); } catch (e) {}
+    try { var t = localStorage.getItem('atlas-theme'); if (t) root.setAttribute('data-theme', t); } catch (e) { }
     b.addEventListener('click', function () {
       var dark = root.getAttribute('data-theme') ? root.getAttribute('data-theme') === 'dark' : matchMedia('(prefers-color-scheme: dark)').matches;
       var nt = dark ? 'light' : 'dark'; root.setAttribute('data-theme', nt);
-      try { localStorage.setItem('atlas-theme', nt); } catch (e) {}
+      try { localStorage.setItem('atlas-theme', nt); } catch (e) { }
       redrawAll();
     });
   })();
@@ -60,7 +60,7 @@
   function closeDrawer() {
     drawer.classList.remove('on'); scrim.classList.remove('on');
     setTimeout(function () { drawer.hidden = true; scrim.hidden = true; }, 260);
-    if (opener && opener.focus) try { opener.focus(); } catch (e) {}
+    if (opener && opener.focus) try { opener.focus(); } catch (e) { }
   }
   $('#dr-close').addEventListener('click', closeDrawer); scrim.addEventListener('click', closeDrawer);
   document.addEventListener('keydown', function (e) {
@@ -88,44 +88,48 @@
     var n = byId[id]; if (!n) return;
     var gk = n.g, color = 'var(--c' + D.G[gk].c + ')';
     if (/^g\d$/.test(id)) {
-      openDrawer({ title: n.l, sub: 'Kelompok', tag: 'Kelompok', color: color, tabs: [['Ringkasan', function (b) {
-        b.appendChild(h('p', { text: D.G[id].note }));
-        section(b, 'Isi kelompok', h('div', { 'class': 'chips' }, n.kids.map(function (k) { return chipBtn(k); })));
-      }]] }, from); return;
+      openDrawer({
+        title: n.l, sub: 'Kelompok', tag: 'Kelompok', color: color, tabs: [['Ringkasan', function (b) {
+          b.appendChild(h('p', { text: D.G[id].note }));
+          section(b, 'Isi kelompok', h('div', { 'class': 'chips' }, n.kids.map(function (k) { return chipBtn(k); })));
+        }]]
+      }, from); return;
     }
     var parents = D.N.filter(function (x) { return (x.from || []).indexOf(id) >= 0; });
     var hs = D.H.filter(function (x) { return x.nodes.indexOf(id) >= 0; });
-    openDrawer({ title: n.l, sub: 'Periode ' + n.per, tag: D.G[gk].n, color: color, start: start, tabs: [
-      ['Pahami', function (b) {
-        section(b, 'Ide dalam satu kalimat', h('p', { text: n.idea }));
-        section(b, 'Analogi', h('p', { 'class': 'ana', text: n.ana }));
-        section(b, 'Cara kerja', ul(n.how, 'ol'));
-        section(b, 'Lahir karena apa', h('p', { text: n.lahir }));
-        section(b, 'Relevansi masa kini', h('p', { text: n.modern }));
-        section(b, 'Contoh penggunaan', h('p', { text: n.ex }));
-      }],
-      ['Kelebihan & kelemahan', function (b) {
-        var two = h('div', { 'class': 'two' }, [h('div', { 'class': 'pro' }, [h('h4', { text: 'Kelebihan' }), ul(n.pros)]), h('div', { 'class': 'con' }, [h('h4', { text: 'Kelemahan' }), ul(n.cons)])]);
-        b.appendChild(two);
-        b.appendChild(h('p', { 'class': 'muted', text: 'Penjelasan = [Interpretasi] penyusun dari pengetahuan umum dan peta lama; belum diverifikasi ke isi sumber primer.' }));
-      }],
-      ['Silsilah & peluang', function (b) {
-        if (n.algos.length) section(b, 'Metode/paper kunci', h('div', { 'class': 'chips' }, n.algos.map(function (a, i) { return chipBtn(id + ':' + i, a[0] + ' (' + a[1] + ')'); })));
-        if ((n.from || []).length) section(b, 'Lahir dari', h('div', { 'class': 'chips' }, n.from.map(function (f) { return chipBtn(f); })));
-        if (parents.length) section(b, 'Melahirkan / diteruskan oleh', h('div', { 'class': 'chips' }, parents.map(function (x) { return chipBtn(x.id); })));
-        var tg = (D.TUGAS || []).filter(function (t) { return t.fam.indexOf(id) >= 0; });
-        if (tg.length) section(b, 'Tugas yang dapat dicapai [Interpretasi]', h('div', { 'class': 'chips' }, tg.map(function (t) { return h('span', { 'class': 'tag', text: t.l }); })));
-        if (hs.length) section(b, 'Hipotesis peluang terkait [Dugaan]', h('div', {}, hs.map(function (x) { var bb = h('button', { type: 'button', 'class': 'btn small', text: x.id + ' · ' + x.t }); bb.addEventListener('click', function () { closeDrawer(); location.hash = '#peluang'; }); return h('p', {}, [bb]); })));
-      }],
-      D.OLDF && D.OLDF[id] ? ['Dari peta lama', function (b) {
-        var o = D.OLDF[id];
-        b.appendChild(h('p', { 'class': 'muted', text: 'Isi dibawa dari peta lama (' + o.lama + '); belum diverifikasi ulang ke sumber primer [Interpretasi].' }));
-        [['Pengusul / tokoh', o.pengusul], ['Asumsi', o.asumsi], ['Input', o.input], ['Masalah yang diatasi', o.masalah], ['Baseline', o.baseline], ['Turunan', o.turunan], ['Relevansi', o.relevansi], ['Contoh', o.contoh]].forEach(function (x) { if (x[1]) section(b, x[0], h('p', { text: x[1] })); });
-        var tb = h('table', { 'class': 'f1' }, [h('tbody', {}, D.OLDF_COLS.map(function (c, i) { return h('tr', {}, [h('th', { scope: 'row', text: c }), h('td', { text: (o.f1 || [])[i] || '—' })]); }))]);
-        section(b, 'Profil ringkas (peta lama)', tb);
-      }] : null,
-      ['Sumber', function (b) { b.appendChild(h('ul', { 'class': 'src' }, (n.refs || []).map(srcLine))); if (!(n.refs || []).length) b.appendChild(h('p', { text: 'Belum ada sumber tertaut.' })); }]
-    ].filter(Boolean) }, from);
+    openDrawer({
+      title: n.l, sub: 'Periode ' + n.per, tag: D.G[gk].n, color: color, start: start, tabs: [
+        ['Pahami', function (b) {
+          section(b, 'Ide dalam satu kalimat', h('p', { text: n.idea }));
+          section(b, 'Analogi', h('p', { 'class': 'ana', text: n.ana }));
+          section(b, 'Cara kerja', ul(n.how, 'ol'));
+          section(b, 'Lahir karena apa', h('p', { text: n.lahir }));
+          section(b, 'Relevansi masa kini', h('p', { text: n.modern }));
+          section(b, 'Contoh penggunaan', h('p', { text: n.ex }));
+        }],
+        ['Kelebihan & kelemahan', function (b) {
+          var two = h('div', { 'class': 'two' }, [h('div', { 'class': 'pro' }, [h('h4', { text: 'Kelebihan' }), ul(n.pros)]), h('div', { 'class': 'con' }, [h('h4', { text: 'Kelemahan' }), ul(n.cons)])]);
+          b.appendChild(two);
+          b.appendChild(h('p', { 'class': 'muted', text: 'Penjelasan = [Interpretasi] penyusun dari pengetahuan umum dan peta lama; belum diverifikasi ke isi sumber primer.' }));
+        }],
+        ['Silsilah & peluang', function (b) {
+          if (n.algos.length) section(b, 'Metode/paper kunci', h('div', { 'class': 'chips' }, n.algos.map(function (a, i) { return chipBtn(id + ':' + i, a[0] + ' (' + a[1] + ')'); })));
+          if ((n.from || []).length) section(b, 'Lahir dari', h('div', { 'class': 'chips' }, n.from.map(function (f) { return chipBtn(f); })));
+          if (parents.length) section(b, 'Melahirkan / diteruskan oleh', h('div', { 'class': 'chips' }, parents.map(function (x) { return chipBtn(x.id); })));
+          var tg = (D.TUGAS || []).filter(function (t) { return t.fam.indexOf(id) >= 0; });
+          if (tg.length) section(b, 'Tugas yang dapat dicapai [Interpretasi]', h('div', { 'class': 'chips' }, tg.map(function (t) { return h('span', { 'class': 'tag', text: t.l }); })));
+          if (hs.length) section(b, 'Hipotesis peluang terkait [Dugaan]', h('div', {}, hs.map(function (x) { var bb = h('button', { type: 'button', 'class': 'btn small', text: x.id + ' · ' + x.t }); bb.addEventListener('click', function () { closeDrawer(); location.hash = '#peluang'; }); return h('p', {}, [bb]); })));
+        }],
+        D.OLDF && D.OLDF[id] ? ['Dari peta lama', function (b) {
+          var o = D.OLDF[id];
+          b.appendChild(h('p', { 'class': 'muted', text: 'Isi dibawa dari peta lama (' + o.lama + '); belum diverifikasi ulang ke sumber primer [Interpretasi].' }));
+          [['Pengusul / tokoh', o.pengusul], ['Asumsi', o.asumsi], ['Input', o.input], ['Masalah yang diatasi', o.masalah], ['Baseline', o.baseline], ['Turunan', o.turunan], ['Relevansi', o.relevansi], ['Contoh', o.contoh]].forEach(function (x) { if (x[1]) section(b, x[0], h('p', { text: x[1] })); });
+          var tb = h('table', { 'class': 'f1' }, [h('tbody', {}, D.OLDF_COLS.map(function (c, i) { return h('tr', {}, [h('th', { scope: 'row', text: c }), h('td', { text: (o.f1 || [])[i] || '—' })]); }))]);
+          section(b, 'Profil ringkas (peta lama)', tb);
+        }] : null,
+        ['Sumber', function (b) { b.appendChild(h('ul', { 'class': 'src' }, (n.refs || []).map(srcLine))); if (!(n.refs || []).length) b.appendChild(h('p', { text: 'Belum ada sumber tertaut.' })); }]
+      ].filter(Boolean)
+    }, from);
   }
 
   /* ---------- lab ---------- */
@@ -466,12 +470,14 @@
         var list = r.cells[c.id] || [], n = list.length, key = r.id + '|' + c.id, hy = D.CELLH[key];
         var b = h('button', { type: 'button', 'class': 'h' + Math.min(n, 3) + (hy ? ' star' : ''), 'aria-label': r.n + ', ' + c.n + ', ' + n + ' sumber' + (hy ? ', ada hipotesis ' + hy : ''), text: String(n) });
         b.addEventListener('click', function () {
-          openDrawer({ title: r.n + ' × ' + c.n, sub: n + ' sumber tertaut di repo', tag: 'Peluang', tabs: [['Isi sel', function (bd) {
-            if (!n) bd.appendChild(h('p', { text: 'Belum dipetakan di repo ini. Ini bukan bukti bahwa topiknya belum diteliti.' }));
-            else bd.appendChild(h('ul', { 'class': 'src' }, list.map(srcLine)));
-            bd.appendChild(h('p', { 'class': 'muted', text: 'Penautan sumber ke sel adalah [Interpretasi] dari judul/abstrak, bukan bukti paper membahas tantangan itu.' }));
-            var hh = D.H.filter(function (x) { return x.id === hy; })[0]; if (hh) { bd.appendChild(h('h4', { text: 'Hipotesis terkait [Dugaan]' })); bd.appendChild(h('p', {}, [h('strong', { text: hh.id + '. ' + hh.t }), ' — ' + hh.klaim])); }
-          }]] }, b);
+          openDrawer({
+            title: r.n + ' × ' + c.n, sub: n + ' sumber tertaut di repo', tag: 'Peluang', tabs: [['Isi sel', function (bd) {
+              if (!n) bd.appendChild(h('p', { text: 'Belum dipetakan di repo ini. Ini bukan bukti bahwa topiknya belum diteliti.' }));
+              else bd.appendChild(h('ul', { 'class': 'src' }, list.map(srcLine)));
+              bd.appendChild(h('p', { 'class': 'muted', text: 'Penautan sumber ke sel adalah [Interpretasi] dari judul/abstrak, bukan bukti paper membahas tantangan itu.' }));
+              var hh = D.H.filter(function (x) { return x.id === hy; })[0]; if (hh) { bd.appendChild(h('h4', { text: 'Hipotesis terkait [Dugaan]' })); bd.appendChild(h('p', {}, [h('strong', { text: hh.id + '. ' + hh.t }), ' — ' + hh.klaim])); }
+            }]]
+          }, b);
         });
         tr.appendChild(h('td', {}, [b]));
       });
@@ -491,7 +497,7 @@
     try { return JSON.parse(localStorage.getItem(FR_KEY) || '[]'); } catch (e) { return []; }
   }
   function setLocalFrontier(list) {
-    try { localStorage.setItem(FR_KEY, JSON.stringify(list)); } catch (e) {}
+    try { localStorage.setItem(FR_KEY, JSON.stringify(list)); } catch (e) { }
   }
   function renderFrontierCards() {
     var box = clear($('#frontier')); if (!box) return;
