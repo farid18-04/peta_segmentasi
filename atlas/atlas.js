@@ -1,4 +1,4 @@
-hhhhhhhhhb\/* Atlas Segmentasi — antarmuka. Semua teks dipasang lewat textContent. Data: ../taksonomi-segmentasi/data.js */
+/* Atlas Segmentasi — antarmuka. Semua teks dipasang lewat textContent. Data: ../taksonomi-segmentasi/data.js */
 (function () {
   'use strict';
   document.documentElement.classList.add('js');
